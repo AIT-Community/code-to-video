@@ -4,9 +4,14 @@
 
 | 作品 | 创作中用到的技能 |
 | --- | --- |
+| [雪落长春](../works/changchun-winter/prompt.md) | [写实文旅](photoreal-tourism/SKILL.md) · [运镜](threejs-scenic-camera/SKILL.md) · [连续配乐](video-music-direction/SKILL.md) · [音画复核](scenic-film-review/SKILL.md) · [封面设计](wechat-article-cover/SKILL.md) · [多比例重排](wechat-cover-reframe/SKILL.md) |
 | [BOP! 汽水广告](../works/bop-soda/prompt.md) | [配乐与动作对拍](video-music-direction/SKILL.md) · [教学封面](wechat-article-cover/SKILL.md) · [多比例重排](wechat-cover-reframe/SKILL.md) |
 | [风经过的夏天](../works/summer-wind/prompt.md) | [几何](threejs-living-book/SKILL.md) · [运镜](threejs-scenic-camera/SKILL.md) · [配乐](video-music-direction/SKILL.md) · [音画复核](scenic-film-review/SKILL.md) · [教程动效](motion-language-studio/SKILL.md) |
 | [云海上的山城](../works/cloud-valley/prompt.md) | [几何](threejs-living-book/SKILL.md) · [树木](threejs-breeze-trees/SKILL.md) · [运镜](threejs-scenic-camera/SKILL.md) · [配乐](video-music-direction/SKILL.md) |
+
+### 试一次地图入景
+
+在[四亭桥的相机轨迹](../works/changchun-winter/shot.mjs)里，`align` 控制朝向，`push` 控制取景范围，`phase` 控制显影。先看[地图与景区怎么对齐](photoreal-tourism/references/map-dive.md)，再把[金色粒子](../works/changchun-winter/reveal.mjs)接到景区的颜色和深度上。两者共用一份[接入示例](../works/changchun-winter/prompt.md#接入自己的场景)。
 
 ### 试一段卡点
 

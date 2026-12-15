@@ -9,9 +9,24 @@
 <p align="center">Short films made with code. Select a GIF to see the prompt behind the shot.</p>
 
 <p align="center">
-  <a href="#bop-sound-soda"><img src="docs/assets/loops.svg" alt="Browse 5 GIF previews"></a>
+  <a href="#winter-in-changchun"><img src="docs/assets/loops.svg" alt="Browse 6 GIF previews"></a>
   <a href="#sky-voyage"><img src="docs/assets/audio.svg" alt="Watch 2 MP4 clips with sound"></a>
-  <a href="#creative-skills"><img src="docs/assets/skills.svg" alt="Explore 10 creative Skills"></a>
+  <a href="#creative-skills"><img src="docs/assets/skills.svg" alt="Explore 11 creative Skills"></a>
+</p>
+
+## Winter in Changchun
+
+**Keep an eye on the four pavilions.** As the camera dives into the map, gold flecks trace the railings and climb to the eaves. By the time the light fades, the camera is gliding toward the first pavilion.
+
+<p align="center">
+  <a href="works/changchun-winter/prompt.md"><img src="works/changchun-winter/changchun-winter.gif" width="480" alt="The map of Changchun opens onto Nanhu Park. Gold flecks outline the snowy roofs and red columns of Four Pavilions Bridge."></a><br>
+  <sub>Nanhu Park · Three.js · 64s film · 32.5–38.3s at full speed</sub><br>
+  <sub>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></sub>
+</p>
+
+<p align="center">
+  <a href="https://www.bilibili.com/video/BV1zjUuzAEWX/">▶ Full film on Bilibili</a> · <a href="https://www.bilibili.com/video/BV1zjUuzAEWX/?t=32">Map dive at 00:32</a><br>
+  <a href="works/changchun-winter/prompt.md">Prompt</a> · <a href="works/changchun-winter/shot.mjs">Camera path</a> · <a href="works/changchun-winter/reveal.mjs">Particle shader</a> · <a href="skills/photoreal-tourism/SKILL.md">Tourism Skill</a>
 </p>
 
 ## BOP! Sound Soda
@@ -90,7 +105,18 @@ Both clips cover **20–30s** of the original films and play at full speed with 
 
 Each Sky Voyage prompt maps out a 30-second shot. In cut G, try starting the climb a second later. Keep the flight path and field of view fixed, then watch when the city appears above the clouds.
 
-Run either example from the repository root to print motion data for your own scene.
+Run any example from the repository root to print motion data for your own scene.
+
+<details>
+<summary><strong>Node.js · Follow the dive into Nanhu Park</strong></summary>
+
+```sh
+node --input-type=module -e "import {shot} from './works/changchun-winter/shot.mjs'; console.log(shot(33), shot(35.7), shot(37.1))"
+```
+
+At 35.7s, the camera is 49 m above the scene origin with a 38° vertical field of view. The two views of the bridge already line up, but the reveal is only 66% complete. [Try it in your scene](works/changchun-winter/prompt.md#接入自己的场景).
+
+</details>
 
 <details>
 <summary><strong>Python 3 · Find the beat where the can lands</strong></summary>
@@ -125,6 +151,7 @@ Start with the [full Skills index](skills/README.md) or jump to a task below. Th
 
 | Task | Skills |
 | --- | --- |
+| Recreate a real place | [Photo matching and map transitions](skills/photoreal-tourism/SKILL.md) |
 | Build a scene | [Geometry](skills/threejs-living-book/SKILL.md) · [Trees](skills/threejs-breeze-trees/SKILL.md) · [Materials](skills/threejs-scenic-materials/SKILL.md) |
 | Direct the motion | [Camera paths](skills/threejs-scenic-camera/SKILL.md) · [Wind & waves](skills/threejs-nature-motion/SKILL.md) · [Music & timing](skills/video-music-direction/SKILL.md) |
 | Finish the film | [Playback review](skills/scenic-film-review/SKILL.md) · [Tutorial graphics](skills/motion-language-studio/SKILL.md) |

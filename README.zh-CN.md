@@ -9,9 +9,24 @@
 <p align="center">用代码拍短片。点开动图，看镜头背后的提示词和做法。</p>
 
 <p align="center">
-  <a href="#汽水罐怎么踩上鼓点"><img src="docs/assets/loops.svg" alt="浏览 5 张动图"></a>
+  <a href="#雪落长春"><img src="docs/assets/loops.svg" alt="浏览 6 张动图"></a>
   <a href="#潮起云航"><img src="docs/assets/audio.svg" alt="观看 2 段有声 MP4"></a>
-  <a href="#创作-skills"><img src="docs/assets/skills.svg" alt="查看 10 个创作 Skills"></a>
+  <a href="#创作-skills"><img src="docs/assets/skills.svg" alt="查看 11 个创作 Skills"></a>
+</p>
+
+## 雪落长春
+
+**盯住地图上的四座亭子。** 镜头往下落，金色粒子沿桥栏爬上亭檐。金光散去，红柱映在水里，镜头顺着石桥飞向第一座亭子。
+
+<p align="center">
+  <a href="works/changchun-winter/prompt.md"><img src="works/changchun-winter/changchun-winter.gif" width="480" alt="镜头从长春地图落向南湖四亭桥，金色粒子勾出积雪的亭檐和红柱。"></a><br>
+  <sub>南湖四亭桥 · Three.js · 64 秒正片 · 第 32.5–38.3 秒原速</sub><br>
+  <sub>地图数据 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></sub>
+</p>
+
+<p align="center">
+  <a href="https://www.bilibili.com/video/BV1zjUuzAEWX/">▶ B 站完整视频</a> · <a href="https://www.bilibili.com/video/BV1zjUuzAEWX/?t=32">00:32 看地图入景</a><br>
+  <a href="works/changchun-winter/prompt.md">提示词与拆解</a> · <a href="works/changchun-winter/shot.mjs">镜头轨迹</a> · <a href="works/changchun-winter/reveal.mjs">粒子显影</a> · <a href="skills/photoreal-tourism/SKILL.md">写实文旅 Skill</a>
 </p>
 
 ## 汽水罐怎么踩上鼓点
@@ -93,6 +108,17 @@
 想动手试试，可以在仓库根目录运行下面任一示例，读取镜头里的动作参数。
 
 <details>
+<summary><strong>Node.js · 从地图落到四亭桥</strong></summary>
+
+```sh
+node --input-type=module -e "import {shot} from './works/changchun-winter/shot.mjs'; console.log(shot(33), shot(35.7), shot(37.1))"
+```
+
+读一下正片第 35.7 秒的结果。相机距场景基准面 49 米，垂直视场角为 38°。地图和景区里的亭子已经对齐，显影才走到约 66%。[接入自己的场景](works/changchun-winter/prompt.md#接入自己的场景)。
+
+</details>
+
+<details>
 <summary><strong>Python 3 · 找到汽水罐落下的那一拍</strong></summary>
 
 只用 Python 标准库。
@@ -125,6 +151,7 @@ node --input-type=module -e "import {shot} from './works/cloud-valley/shot.mjs';
 
 | 任务 | 可复用的 Skills |
 | --- | --- |
+| 写实文旅 | [实拍对照与地图入景](skills/photoreal-tourism/SKILL.md) |
 | 场景 | [立体几何](skills/threejs-living-book/SKILL.md) · [树木](skills/threejs-breeze-trees/SKILL.md) · [材质与光影](skills/threejs-scenic-materials/SKILL.md) |
 | 动态 | [镜头运动](skills/threejs-scenic-camera/SKILL.md) · [风雨与海浪](skills/threejs-nature-motion/SKILL.md) · [配乐与卡点](skills/video-music-direction/SKILL.md) |
 | 后期 | [音画复核](skills/scenic-film-review/SKILL.md) · [教程动效](skills/motion-language-studio/SKILL.md) |
