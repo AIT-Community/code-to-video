@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="#quick-start">Quick start</a> · <a href="#credits">Credits</a>
+  <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="#quick-start">Quick start</a> · <a href="#wechat-group">WeChat group</a> · <a href="#credits">Credits</a>
 </p>
 
 <p align="center">Short films made with code. Select a GIF to see the prompt behind the shot.</p>
@@ -156,6 +156,14 @@ Start with the [full Skills index](skills/README.md) or jump to a task below. Th
 | Direct the motion | [Camera paths](skills/threejs-scenic-camera/SKILL.md) · [Wind & waves](skills/threejs-nature-motion/SKILL.md) · [Music & timing](skills/video-music-direction/SKILL.md) |
 | Finish the film | [Playback review](skills/scenic-film-review/SKILL.md) · [Tutorial graphics](skills/motion-language-studio/SKILL.md) |
 | Design a cover | [Cover design](skills/wechat-article-cover/SKILL.md) · [Aspect ratios](skills/wechat-cover-reframe/SKILL.md) |
+
+## WeChat group
+
+<p align="center">
+  Join AIT Community on WeChat to share how you make videos with code.<br><br>
+  <a href="docs/assets/wechat-group.png"><img src="docs/assets/wechat-group.png" width="300" alt="WeChat QR code for 小雨AI验货局 &amp; AIT社区 1 群"></a><br>
+  <sub>Scan before December 22, 2026. Click the image for the full-size QR code.</sub>
+</p>
 
 ## Credits
 

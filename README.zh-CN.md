@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <strong>简体中文</strong> · <a href="#快速上手">快速上手</a> · <a href="#素材来源">素材来源</a>
+  <a href="README.md">English</a> · <strong>简体中文</strong> · <a href="#快速上手">快速上手</a> · <a href="#微信交流群">微信交流群</a> · <a href="#素材来源">素材来源</a>
 </p>
 
 <p align="center">用代码拍短片。点开动图，看镜头背后的提示词和做法。</p>
@@ -156,6 +156,14 @@ node --input-type=module -e "import {shot} from './works/cloud-valley/shot.mjs';
 | 动态 | [镜头运动](skills/threejs-scenic-camera/SKILL.md) · [风雨与海浪](skills/threejs-nature-motion/SKILL.md) · [配乐与卡点](skills/video-music-direction/SKILL.md) |
 | 后期 | [音画复核](skills/scenic-film-review/SKILL.md) · [教程动效](skills/motion-language-studio/SKILL.md) |
 | 封面 | [封面设计](skills/wechat-article-cover/SKILL.md) · [多比例重排](skills/wechat-cover-reframe/SKILL.md) |
+
+## 微信交流群
+
+<p align="center">
+  用微信扫码加入「小雨AI验货局 &amp; AIT社区 1 群」，交流代码视频创作。<br><br>
+  <a href="docs/assets/wechat-group.png"><img src="docs/assets/wechat-group.png" width="300" alt="小雨AI验货局 &amp; AIT社区 1 群的微信入群二维码"></a><br>
+  <sub>请在 2026 年 12 月 22 日前扫码。点击图片可查看原图。</sub>
+</p>
 
 ## 素材来源
 
