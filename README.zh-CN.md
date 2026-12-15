@@ -136,6 +136,10 @@ node --input-type=module -e "import {shot} from './works/cloud-valley/shot.mjs';
 - 飞艇采用 Innerscene Corp 的 [Airship Blimp](https://www.innerscene.com/tools/library/3d-parts/airship-blimp-c24324d5)，原模型标记为 CC0，成片调整了艇身、配色和运动。
 - Skills 中的第三方许可见 [Three.js](skills/threejs-breeze-trees/assets/tree/LICENSE) 和 [ReelCue](skills/video-music-direction/references/reelcue/LICENSE)。
 
+## 开源协议
+
+本项目采用 [MIT 许可证](LICENSE)。第三方代码和素材遵循各自的许可条款。
+
 ---
 
 <p align="center">

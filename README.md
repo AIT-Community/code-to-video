@@ -136,6 +136,10 @@ Start with the [full Skills index](skills/README.md) or jump to a task below. Th
 - [Airship Blimp](https://www.innerscene.com/tools/library/3d-parts/airship-blimp-c24324d5) by Innerscene Corp · CC0. Adapted the hull, colors, and motion.
 - Third-party licenses for the Skills are included with [Three.js](skills/threejs-breeze-trees/assets/tree/LICENSE) and [ReelCue](skills/video-music-direction/references/reelcue/LICENSE).
 
+## License
+
+This project is licensed under the [MIT License](LICENSE). Third-party code and assets retain their original licenses.
+
 ---
 
 <p align="center">
