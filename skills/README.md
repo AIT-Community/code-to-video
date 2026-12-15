@@ -1,6 +1,24 @@
-# 《潮起云航》共用技能
+# 代码视频共用 Skills
 
-两个版本都从这个目录引用技能。这里保留工程侧的脚本和参考资料，版本变化写在各自的提示词里。更换版本无需重新安装技能。
+同一项技能只保留一份。作品页说明本片如何使用，技能目录提供脚本和参考资料。
+
+| 作品 | 创作中用到的技能 |
+| --- | --- |
+| [风经过的夏天](../works/summer-wind/prompt.md) | [几何](threejs-living-book/SKILL.md) · [运镜](threejs-scenic-camera/SKILL.md) · [配乐](video-music-direction/SKILL.md) · [音画复核](scenic-film-review/SKILL.md) · [教程动效](motion-language-studio/SKILL.md) |
+| [云海上的山城](../works/cloud-valley/prompt.md) | [几何](threejs-living-book/SKILL.md) · [树木](threejs-breeze-trees/SKILL.md) · [运镜](threejs-scenic-camera/SKILL.md) · [配乐](video-music-direction/SKILL.md) |
+
+### 试一段跟拍
+
+用 Node.js 在仓库根目录运行以下命令。两个小模块只计算轨迹，不需要安装 Three.js。接入场景时，按作品页的示例将 `subject`、`eye` 和 `aim` 分别用于主体位置、相机位置和瞄点。`fov` 是垂直视场角，单位为度。
+
+```sh
+node --input-type=module -e "import {shot} from './works/summer-wind/shot.mjs'; console.log(shot(39), shot(42))"
+node --input-type=module -e "import {shot} from './works/cloud-valley/shot.mjs'; console.log(shot(25), shot(28))"
+```
+
+在[海桥](../works/summer-wind/shot.mjs)上，列车比相机前进得更快。在[索道](../works/cloud-valley/shot.mjs)上，相机位置和瞄点都从同一个车厢坐标算起。把两次采样的 `eye` 分别减去 `subject`，就能看出两种跟拍的区别。
+
+## 潮起云航 · Astra 6.2 和 6.3
 
 | 需要解决的问题 | 入口 | 在本片中看哪里 |
 | --- | --- | --- |
@@ -16,7 +34,7 @@
 
 从对应目录读取 `SKILL.md`，按任务加载它引用的脚本与资料。保留目录间的相对位置。无需向本机全局技能目录复制文件。已有同名技能时，先比对差异。
 
-`threejs-living-book` 仅包含本作品用到的几何工具和核验部分。其他技能里提到的书页、手卷、旅行相册与外部场景工程是其他项目的用法，不随这两个视频发布。原工程专有链接已去掉，通用脚本保留。树木和配乐参考的第三方许可分别见 [Three.js](threejs-breeze-trees/assets/tree/LICENSE) 和 [ReelCue](video-music-direction/references/reelcue/LICENSE)。
+`threejs-living-book` 只收录风景作品用到的几何工具和核验部分。`motion-language-studio` 收录海岛教程使用的屏幕动效和波形图示。书页、手卷、旅行相册与外部场景工程不随这些视频发布。树木和配乐参考的第三方许可分别见 [Three.js](threejs-breeze-trees/assets/tree/LICENSE) 和 [ReelCue](video-music-direction/references/reelcue/LICENSE)。
 
 在仓库根目录用 Node.js、Python 3、FFmpeg 和 ffprobe 检查两段有声预览。
 

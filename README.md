@@ -1,5 +1,19 @@
 # code-to-video
-用代码制作视频，分享提示词、效果视频、示例代码和可复用的 Skills。
+用代码制作视频。先看动图，再从感兴趣的镜头进入提示词、示例代码和 [Skills 索引](skills/README.md)。
+
+## 大世界怎么拍
+
+一座海岛，十三个镜头。一座山城，十个镜头。每部短片都用 Three.js 搭一张完整的地图，再在地图里换机位。看下面的两次跟拍，留意车窗和背景的相对运动。
+
+| 风经过的夏天 · 海上列车 | 云海上的山城 · 高山缆车 |
+| :---: | :---: |
+| [▶ B 站教程与正片](https://www.bilibili.com/video/BV1EfC9zyEkz/) · [从 01:20 看正片](https://www.bilibili.com/video/BV1EfC9zyEkz/?t=80) | [▶ B 站教程与正片](https://www.bilibili.com/video/BV1P2C9zXE5H/) · [从 00:55 看正片](https://www.bilibili.com/video/BV1P2C9zXE5H/?t=55) |
+| [![红色列车掠过海桥，近处的桥墩和浪花滑出画面](works/summer-wind/summer-wind.gif)](works/summer-wind/prompt.md) | [![红缆车越过湖湾，背后的钟楼和山镇逐渐露出来](works/cloud-valley/cloud-valley.gif)](works/cloud-valley/prompt.md) |
+| [完整提示词与 13 镜分镜](works/summer-wind/prompt.md) · [列车跟拍代码](works/summer-wind/shot.mjs) | [完整提示词与 10 镜分镜](works/cloud-valley/prompt.md) · [缆车跟拍代码](works/cloud-valley/shot.mjs) |
+
+左边截自正片第 39–43 秒，相机沿桥移动，列车从镜头前赶过去。右边截自第 25–29 秒，相机跟着车厢一起走，再侧移拉开距离，让出背后的红屋顶。两张 GIF 均为原速。
+
+想把自己的短片做成教程，可以从[旁白、关键词和画面怎么对齐](skills/motion-language-studio/SKILL.md)开始。
 
 ## 潮起云航
 
@@ -15,9 +29,7 @@
 
 ### 怎么复用
 
-先看每版提示词中的 30 秒完整分镜，再看多轮创作时的关键原话。两个版本共用一份 [Skills 和验收命令](skills/README.md)。
-
-后续作品独立建目录。已有同名技能先比对内容，相同的直接引用，有差异的单独审查。作品特有的参数和取舍留在对应版本里。
+两版提示词都按 30 秒的镜头时间展开。想试试改变出云时机对画面的影响，可以配合[共用 Skills](skills/README.md)，只调整抬升起点，保留原来的视场角和飞行路线。
 
 ### 素材来源
 
