@@ -1,6 +1,6 @@
 # 潮起云航 · Astra 6.2 · 雷云后的群岛
 
-[10 秒有声片段](sky-voyage-astra-6.2-preview.mp4?raw=1) · [共用技能和检查命令](../../../skills/README.md)
+[B 站完整版 · 迟来的 6.2 Astra](https://www.bilibili.com/video/BV1dNCRzzEwV/) · [10 秒有声片段](sky-voyage-astra-6.2-preview.mp4?raw=1) · [共用技能和检查命令](../../../skills/README.md)
 
 先让观众随船在风浪里待一会儿。镜头升到云上，近处的飞艇慢慢掠过，远处才有了群岛的尺度。
 

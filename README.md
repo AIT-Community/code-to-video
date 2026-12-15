@@ -3,14 +3,15 @@
 
 ## 潮起云航
 
-同一艘渔船，同一段音乐。Astra 6.2 让你在暴雨里跟船走一段，穿过云层后远望群岛。Astra 6.3 在第 1 秒开始抬升，从飞艇下方穿过，再沿着悬城的石拱和花园绕行。
+同一艘渔船，同一段音乐。Astra 6.2 穿过暴雨，远望落日下的群岛。Astra 6.3 把目的地换成空中花园城。B 站发布的 F 版从远处看城，仓库里的 G 版在第 1 秒开始抬升，最后沿石拱和庭院绕行。
 
-| Astra 6.2 · 雷云后的群岛 | Astra 6.3 · 飞越悬庭 G 版 |
+| Astra 6.2 · 雷云后的群岛 | Astra 6.3 · 空中花园城 |
 | :---: | :---: |
+| [▶ B 站看完整版 · 迟来的 6.2 Astra](https://www.bilibili.com/video/BV1dNCRzzEwV/) | [▶ B 站看完整版 · 天空之城（F 版远景）](https://www.bilibili.com/video/BV1fZC9z5Eig/) |
 | ![飞艇飞入落日下的群岛](works/sky-voyage/astra-6.2/sky-voyage-astra-6.2.gif) | ![沿向阳的石拱绕进空中花园](works/sky-voyage/astra-6.3/sky-voyage-astra-6.3.gif) |
-| [10 秒有声片段 · MP4](works/sky-voyage/astra-6.2/sky-voyage-astra-6.2-preview.mp4?raw=1) · [提示词](works/sky-voyage/astra-6.2/prompt.md) | [10 秒有声片段 · MP4](works/sky-voyage/astra-6.3/sky-voyage-astra-6.3-preview.mp4?raw=1) · [提示词](works/sky-voyage/astra-6.3/prompt.md) |
+| [10 秒有声片段 · MP4](works/sky-voyage/astra-6.2/sky-voyage-astra-6.2-preview.mp4?raw=1) · [提示词](works/sky-voyage/astra-6.2/prompt.md) | [G 版绕城 · 10 秒有声片段](works/sky-voyage/astra-6.3/sky-voyage-astra-6.3-preview.mp4?raw=1) · [G 版提示词](works/sky-voyage/astra-6.3/prompt.md) |
 
-两段都截自原片第 20–30 秒，保持原速，统一为 720p、24 fps。可以同时看第 3 秒，一边是飞艇与群岛的距离，另一边是石拱和树冠之间的视差。两版的场景和机位也有变化，比较时请把这些变化一起考虑。
+两段 MP4 都截自各自原片的第 20–30 秒，保持原速，统一为 720p、24 fps。可以同时看第 3 秒，一边是飞艇与群岛的距离，另一边是石拱和树冠之间的视差。两版的场景和机位也有变化，比较时请把这些变化一起考虑。
 
 ### 怎么复用
 
