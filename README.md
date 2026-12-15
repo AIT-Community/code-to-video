@@ -1,45 +1,143 @@
-# code-to-video
-用代码制作视频。先看动图，再从感兴趣的镜头进入提示词、示例代码和 [Skills 索引](skills/README.md)。
+<p align="center">
+  <img src="docs/assets/code-to-video.svg" width="100%" alt="Code to Video · AIT Community">
+</p>
 
-## 汽水罐怎么踩上鼓点
+<p align="center">
+  <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="#quick-start">Quick start</a> · <a href="#credits">Credits</a>
+</p>
 
-| BOP! SOUND SODA · 6.3 Astra | 30 秒广告里的 64 拍 |
-| :---: | :--- |
-| [![七罐汽水旋转后停住，镜头推向笑脸，橙罐带着两罐汽水从黑胶上弹起](works/bop-soda/bop-soda.gif)](works/bop-soda/prompt.md) | **先看橙罐的底部。**<br>鼓点落下时，它刚好碰到唱片。再看两边的罐子，弹跳晚了约 88 毫秒。<br><br>[▶ B 站教程与正片](https://www.bilibili.com/video/BV1FRC9z7EzF/) · [从 00:30 看正片](https://www.bilibili.com/video/BV1FRC9z7EzF/?t=30)<br><br>[完整提示词与制作拆解](works/bop-soda/prompt.md)<br>[八拍动作代码](works/bop-soda/shot.py) · [原配乐合成代码](works/bop-soda/music.py) |
+<p align="center">Short films made with code. Select a GIF to see the prompt behind the shot.</p>
 
-动图截自正片第 13.2–16.8 秒，保持原速。听 B 站正片的第 15 秒，底鼓和开罐声一起回来。
+<p align="center">
+  <a href="#bop-sound-soda"><img src="docs/assets/loops.svg" alt="Browse 5 GIF previews"></a>
+  <a href="#sky-voyage"><img src="docs/assets/audio.svg" alt="Watch 2 MP4 clips with sound"></a>
+  <a href="#creative-skills"><img src="docs/assets/skills.svg" alt="Explore 10 creative Skills"></a>
+</p>
 
-## 大世界怎么拍
+## BOP! Sound Soda
 
-一座海岛，十三个镜头。一座山城，十个镜头。每部短片都用 Three.js 搭一张完整的地图，再在地图里换机位。看下面的两次跟拍，留意车窗和背景的相对运动。
+**Can you spot the beat with the sound off?** Watch the bottom of the orange can. Its base touches the record just as the kick drum hits. The two cans beside it bounce about **88 ms** later.
 
-| 风经过的夏天 · 海上列车 | 云海上的山城 · 高山缆车 |
-| :---: | :---: |
-| [▶ B 站教程与正片](https://www.bilibili.com/video/BV1EfC9zyEkz/) · [从 01:20 看正片](https://www.bilibili.com/video/BV1EfC9zyEkz/?t=80) | [▶ B 站教程与正片](https://www.bilibili.com/video/BV1P2C9zXE5H/) · [从 00:55 看正片](https://www.bilibili.com/video/BV1P2C9zXE5H/?t=55) |
-| [![红色列车掠过海桥，近处的桥墩和浪花滑出画面](works/summer-wind/summer-wind.gif)](works/summer-wind/prompt.md) | [![红缆车越过湖湾，背后的钟楼和山镇逐渐露出来](works/cloud-valley/cloud-valley.gif)](works/cloud-valley/prompt.md) |
-| [完整提示词与 13 镜分镜](works/summer-wind/prompt.md) · [列车跟拍代码](works/summer-wind/shot.mjs) | [完整提示词与 10 镜分镜](works/cloud-valley/prompt.md) · [缆车跟拍代码](works/cloud-valley/shot.mjs) |
+<p align="center">
+  <a href="works/bop-soda/prompt.md"><img src="works/bop-soda/bop-soda.gif" width="480" alt="Seven cans spin to a stop. The camera pushes in on a smile before three cans bounce on a vinyl record."></a><br>
+  <sub>BOP! SOUND SODA · Astra 6.3 · 64 beats in 30s · 128 BPM</sub>
+</p>
 
-左边截自正片第 39–43 秒，相机沿桥移动，列车从镜头前赶过去。右边截自第 25–29 秒，相机跟着车厢一起走，再侧移拉开距离，让出背后的红屋顶。两张 GIF 均为原速。
+<p align="center">
+  <a href="https://www.bilibili.com/video/BV1FRC9z7EzF/?t=30">▶ Ad at 00:30</a> · <a href="https://www.bilibili.com/video/BV1FRC9z7EzF/">Bilibili tutorial</a><br>
+  <a href="works/bop-soda/prompt.md">Prompt</a> · <a href="works/bop-soda/shot.py">8-beat demo</a> · <a href="works/bop-soda/music.py">Music code</a>
+</p>
 
-想把自己的短片做成教程，可以从[旁白、关键词和画面怎么对齐](skills/motion-language-studio/SKILL.md)开始。
+The loop shows **13.2–16.8s** of the ad at full speed. Listen at **15s** in the film to hear the kick return in sync with the pop of the can.
 
-## 潮起云航
+## Tracking shots
 
-同一艘渔船，同一段音乐。Astra 6.2 穿过暴雨，远望落日下的群岛。Astra 6.3 把目的地换成空中花园城。B 站发布的 F 版从远处看城，仓库里的 G 版在第 1 秒开始抬升，最后沿石拱和庭院绕行。
+One island, thirteen shots. One mountain town, ten shots. Each film uses a single Three.js map. Watch the windows against the background to see how the camera moves.
 
-| Astra 6.2 · 雷云后的群岛 | Astra 6.3 · 空中花园城 |
-| :---: | :---: |
-| [▶ B 站看完整版 · 迟来的 6.2 Astra](https://www.bilibili.com/video/BV1dNCRzzEwV/) | [▶ B 站看完整版 · 天空之城（F 版远景）](https://www.bilibili.com/video/BV1fZC9z5Eig/) |
-| ![飞艇飞入落日下的群岛](works/sky-voyage/astra-6.2/sky-voyage-astra-6.2.gif) | ![沿向阳的石拱绕进空中花园](works/sky-voyage/astra-6.3/sky-voyage-astra-6.3.gif) |
-| [10 秒有声片段 · MP4](works/sky-voyage/astra-6.2/sky-voyage-astra-6.2-preview.mp4?raw=1) · [提示词](works/sky-voyage/astra-6.2/prompt.md) | [G 版绕城 · 10 秒有声片段](works/sky-voyage/astra-6.3/sky-voyage-astra-6.3-preview.mp4?raw=1) · [G 版提示词](works/sky-voyage/astra-6.3/prompt.md) |
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <strong>Summer Wind</strong><br>
+      <sub>Coastal train · 39–43s</sub><br><br>
+      <a href="works/summer-wind/prompt.md"><img src="works/summer-wind/summer-wind.gif" width="100%" alt="A red train races across a sea bridge as the piers and spray sweep past."></a><br>
+      <a href="https://www.bilibili.com/video/BV1EfC9zyEkz/?t=80">▶ 01:20</a> · <a href="https://www.bilibili.com/video/BV1EfC9zyEkz/">Guide</a><br>
+      <a href="works/summer-wind/prompt.md" title="Prompt and 13-shot storyboard">Prompt</a> · <a href="works/summer-wind/shot.mjs">Code</a>
+    </td>
+    <td width="50%" align="center">
+      <strong>Cloud Valley</strong><br>
+      <sub>Cable car · 25–29s</sub><br><br>
+      <a href="works/cloud-valley/prompt.md"><img src="works/cloud-valley/cloud-valley.gif" width="100%" alt="A red cable car crosses a bay, revealing a clock tower and a hillside town."></a><br>
+      <a href="https://www.bilibili.com/video/BV1P2C9zXE5H/?t=55">▶ 00:55</a> · <a href="https://www.bilibili.com/video/BV1P2C9zXE5H/">Guide</a><br>
+      <a href="works/cloud-valley/prompt.md" title="Prompt and 10-shot storyboard">Prompt</a> · <a href="works/cloud-valley/shot.mjs">Code</a>
+    </td>
+  </tr>
+</table>
 
-两段 MP4 都截自各自原片的第 20–30 秒，保持原速，统一为 720p、24 fps。可以同时看第 3 秒，一边是飞艇与群岛的距离，另一边是石拱和树冠之间的视差。两版的场景和机位也有变化，比较时请把这些变化一起考虑。
+**The train overtakes the camera** as they travel along the bridge. **The cable car stays in frame** as the camera matches its speed, then glides sideways to reveal the red rooftops. Both loops play at full speed.
 
-### 怎么复用
+Turning a short into a tutorial? See [how to time narration, keywords, and visuals](skills/motion-language-studio/SKILL.md).
 
-两版提示词都按 30 秒的镜头时间展开。想试试改变出云时机对画面的影响，可以配合[共用 Skills](skills/README.md)，只调整抬升起点，保留原来的视场角和飞行路线。
+## Sky Voyage
 
-### 素材来源
+Same fishing boat, same score, two destinations. Astra 6.2 climbs through a storm to reveal islands at sunset. Astra 6.3 heads for a garden city in the sky.
 
-- 渔船采用 Poly by Google 的 [Boat](https://poly.pizza/m/d2QPCNGeGp3)，按 [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) 署名。调整了几何结构、配色和舱窗玻璃，并为新版调整灯光与材质。
-- 飞艇采用 Innerscene Corp 的 [Airship Blimp](https://www.innerscene.com/tools/library/3d-parts/airship-blimp-c24324d5)，原模型标记为 CC0，成片调整了艇身、配色和运动。
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <strong>Astra 6.2</strong><br>
+      <sub>Sunset islands</sub><br><br>
+      <a href="works/sky-voyage/astra-6.2/prompt.md"><img src="works/sky-voyage/astra-6.2/sky-voyage-astra-6.2.gif" width="100%" alt="An airship drifts toward a chain of islands at sunset."></a><br>
+      <a href="works/sky-voyage/astra-6.2/sky-voyage-astra-6.2-preview.mp4?raw=1">▶ 10s MP4</a><br>
+      <a href="https://www.bilibili.com/video/BV1dNCRzzEwV/" title="迟来的 6.2 Astra">Film</a> · <a href="works/sky-voyage/astra-6.2/prompt.md">Prompt</a>
+    </td>
+    <td width="50%" align="center">
+      <strong>Astra 6.3</strong><br>
+      <sub>Sky gardens · Cut G</sub><br><br>
+      <a href="works/sky-voyage/astra-6.3/prompt.md"><img src="works/sky-voyage/astra-6.3/sky-voyage-astra-6.3.gif" width="100%" alt="The camera banks around a sunlit stone arch into a garden above the clouds."></a><br>
+      <a href="works/sky-voyage/astra-6.3/sky-voyage-astra-6.3-preview.mp4?raw=1">▶ 10s MP4</a><br>
+      <a href="https://www.bilibili.com/video/BV1fZC9z5Eig/">Cut F</a> · <a href="works/sky-voyage/astra-6.3/prompt.md">Prompt</a>
+    </td>
+  </tr>
+</table>
+
+**Astra 6.3 has two cuts.** Cut F on Bilibili keeps the city in the distance. The GIF, clip, and prompt here follow cut G. The camera starts climbing one second in and ends with a close pass around the arches and courtyards.
+
+**Pause both clips at 00:03.** Compare the gap between the airship and the islands with the way the arch slides past the treetops. Both the scene and the camera path change between films.
+
+Both clips cover **20–30s** of the original films and play at full speed with sound (720p, 24 fps).
+
+## Quick start
+
+Each Sky Voyage prompt maps out a 30-second shot. In cut G, try starting the climb a second later. Keep the flight path and field of view fixed, then watch when the city appears above the clouds.
+
+Run either example from the repository root to print motion data for your own scene.
+
+<details>
+<summary><strong>Python 3 · Find the beat where the can lands</strong></summary>
+
+Uses the Python standard library.
+
+```sh
+python works/bop-soda/shot.py
+```
+
+Watch the rotation at beat 31, the camera position at 31.75, and the jump height at 32. At 128 BPM, beat 32 lands exactly at 15 seconds.
+
+</details>
+
+<details>
+<summary><strong>Node.js · Compare the two tracking shots</strong></summary>
+
+You only need Node.js to calculate the camera positions.
+
+```sh
+node --input-type=module -e "import {shot} from './works/summer-wind/shot.mjs'; console.log(shot(39), shot(42))"
+node --input-type=module -e "import {shot} from './works/cloud-valley/shot.mjs'; console.log(shot(25), shot(28))"
+```
+
+Subtract `subject` from `eye` at each timestamp to see how the camera moves relative to the vehicle. `aim` is the look-at point and `fov` is the vertical field of view in degrees.
+
+</details>
+
+## Creative Skills
+
+Start with the [full Skills index](skills/README.md) or jump to a task below. The prompts, Skills, and Bilibili tutorials are in Chinese.
+
+| Task | Skills |
+| --- | --- |
+| Build a scene | [Geometry](skills/threejs-living-book/SKILL.md) · [Trees](skills/threejs-breeze-trees/SKILL.md) · [Materials](skills/threejs-scenic-materials/SKILL.md) |
+| Direct the motion | [Camera paths](skills/threejs-scenic-camera/SKILL.md) · [Wind & waves](skills/threejs-nature-motion/SKILL.md) · [Music & timing](skills/video-music-direction/SKILL.md) |
+| Finish the film | [Playback review](skills/scenic-film-review/SKILL.md) · [Tutorial graphics](skills/motion-language-studio/SKILL.md) |
+| Design a cover | [Cover design](skills/wechat-article-cover/SKILL.md) · [Aspect ratios](skills/wechat-cover-reframe/SKILL.md) |
+
+## Credits
+
+- [Boat](https://poly.pizza/m/d2QPCNGeGp3) by Poly by Google · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Adapted the geometry, colors, and cabin glass, with lighting and material changes for the later version.
+- [Airship Blimp](https://www.innerscene.com/tools/library/3d-parts/airship-blimp-c24324d5) by Innerscene Corp · CC0. Adapted the hull, colors, and motion.
+- Third-party licenses for the Skills are included with [Three.js](skills/threejs-breeze-trees/assets/tree/LICENSE) and [ReelCue](skills/video-music-direction/references/reelcue/LICENSE).
+
+---
+
+<p align="center">
+  <a href="https://github.com/AIT-Community">AIT Community</a> · <a href="https://github.com/AIT-Community/code-to-video/issues">Feedback</a> · <a href="README.zh-CN.md">简体中文</a>
+</p>

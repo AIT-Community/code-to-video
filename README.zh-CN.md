@@ -1,0 +1,143 @@
+<p align="center">
+  <img src="docs/assets/code-to-video.svg" width="100%" alt="Code to Video · AIT Community">
+</p>
+
+<p align="center">
+  <a href="README.md">English</a> · <strong>简体中文</strong> · <a href="#快速上手">快速上手</a> · <a href="#素材来源">素材来源</a>
+</p>
+
+<p align="center">用代码拍短片。点开动图，看镜头背后的提示词和做法。</p>
+
+<p align="center">
+  <a href="#汽水罐怎么踩上鼓点"><img src="docs/assets/loops.svg" alt="浏览 5 张动图"></a>
+  <a href="#潮起云航"><img src="docs/assets/audio.svg" alt="观看 2 段有声 MP4"></a>
+  <a href="#创作-skills"><img src="docs/assets/skills.svg" alt="查看 10 个创作 Skills"></a>
+</p>
+
+## 汽水罐怎么踩上鼓点
+
+**关掉声音，还能看出鼓点在哪儿吗？** 盯住橙罐的底部。它刚碰到黑胶唱片，底鼓就响了。两边的罐子晚了约 **88 毫秒** 才弹起。
+
+<p align="center">
+  <a href="works/bop-soda/prompt.md"><img src="works/bop-soda/bop-soda.gif" width="480" alt="七罐汽水旋转后停住，镜头推向笑脸，橙罐带着两罐汽水从黑胶上弹起。"></a><br>
+  <sub>BOP! SOUND SODA · 6.3 Astra · 30 秒 64 拍 · 128 BPM</sub>
+</p>
+
+<p align="center">
+  <a href="https://www.bilibili.com/video/BV1FRC9z7EzF/?t=30">▶ 00:30 看正片</a> · <a href="https://www.bilibili.com/video/BV1FRC9z7EzF/">B 站教程与正片</a><br>
+  <a href="works/bop-soda/prompt.md">提示词与拆解</a> · <a href="works/bop-soda/shot.py">八拍代码</a> · <a href="works/bop-soda/music.py">配乐代码</a>
+</p>
+
+动图截自广告第 **13.2–16.8 秒**，保持原速。听正片第 **15 秒**，底鼓和开罐声一起回来了。
+
+## 大世界怎么拍
+
+一座海岛，十三个镜头。一座山城，十个镜头。每部短片都用 Three.js 搭一张完整的地图，再在地图里换机位。看下面的两次跟拍，留意车窗和背景的相对运动。
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <strong>风经过的夏天</strong><br>
+      <sub>海上列车 · 39–43 秒</sub><br><br>
+      <a href="works/summer-wind/prompt.md"><img src="works/summer-wind/summer-wind.gif" width="100%" alt="红色列车掠过海桥，近处的桥墩和浪花滑出画面。"></a><br>
+      <a href="https://www.bilibili.com/video/BV1EfC9zyEkz/?t=80">▶ 01:20</a> · <a href="https://www.bilibili.com/video/BV1EfC9zyEkz/">教程</a><br>
+      <a href="works/summer-wind/prompt.md" title="完整提示词与 13 镜分镜">提示词</a> · <a href="works/summer-wind/shot.mjs">代码</a>
+    </td>
+    <td width="50%" align="center">
+      <strong>云海上的山城</strong><br>
+      <sub>高山缆车 · 25–29 秒</sub><br><br>
+      <a href="works/cloud-valley/prompt.md"><img src="works/cloud-valley/cloud-valley.gif" width="100%" alt="红缆车越过湖湾，背后的钟楼和山镇逐渐露出来。"></a><br>
+      <a href="https://www.bilibili.com/video/BV1P2C9zXE5H/?t=55">▶ 00:55</a> · <a href="https://www.bilibili.com/video/BV1P2C9zXE5H/">教程</a><br>
+      <a href="works/cloud-valley/prompt.md" title="完整提示词与 10 镜分镜">提示词</a> · <a href="works/cloud-valley/shot.mjs">代码</a>
+    </td>
+  </tr>
+</table>
+
+**列车从镜头前赶过去**，相机也沿着桥走，只是慢了一点。**缆车一直留在画面里**，相机先跟着车厢走，再侧移拉开距离，露出背后的红屋顶。两张动图均为原速。
+
+想把自己的短片做成教程，可以从[旁白、关键词和画面怎么对齐](skills/motion-language-studio/SKILL.md)开始。
+
+## 潮起云航
+
+同一艘渔船，同一段音乐。Astra 6.2 穿过暴雨，远望落日下的群岛。Astra 6.3 把目的地换成空中花园城。
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <strong>Astra 6.2</strong><br>
+      <sub>雷云后的群岛</sub><br><br>
+      <a href="works/sky-voyage/astra-6.2/prompt.md"><img src="works/sky-voyage/astra-6.2/sky-voyage-astra-6.2.gif" width="100%" alt="飞艇飞入落日下的群岛。"></a><br>
+      <a href="works/sky-voyage/astra-6.2/sky-voyage-astra-6.2-preview.mp4?raw=1">▶ 10 秒有声</a><br>
+      <a href="https://www.bilibili.com/video/BV1dNCRzzEwV/" title="迟来的 6.2 Astra">正片</a> · <a href="works/sky-voyage/astra-6.2/prompt.md">提示词</a>
+    </td>
+    <td width="50%" align="center">
+      <strong>Astra 6.3</strong><br>
+      <sub>空中花园城 · G 版</sub><br><br>
+      <a href="works/sky-voyage/astra-6.3/prompt.md"><img src="works/sky-voyage/astra-6.3/sky-voyage-astra-6.3.gif" width="100%" alt="沿向阳的石拱绕进空中花园。"></a><br>
+      <a href="works/sky-voyage/astra-6.3/sky-voyage-astra-6.3-preview.mp4?raw=1">▶ 10 秒有声</a><br>
+      <a href="https://www.bilibili.com/video/BV1fZC9z5Eig/">F 版</a> · <a href="works/sky-voyage/astra-6.3/prompt.md">提示词</a>
+    </td>
+  </tr>
+</table>
+
+**Astra 6.3 有两个版本。** B 站的《天空之城》是 F 版，从远处看城。这里的动图、有声片段和提示词对应 G 版，镜头在第 1 秒开始抬升，最后沿石拱和庭院绕行。
+
+**把两段有声片段都停在第 3 秒。** 一边看飞艇与群岛的距离，另一边看石拱和树冠之间的视差。比较时记得，两版的场景和机位也都变了。
+
+两段 MP4 都截自各自原片的第 **20–30 秒**，保留原速和声音，统一为 720p、24 fps。
+
+## 快速上手
+
+《潮起云航》的两版提示词都按 30 秒的镜头时间展开。试着让 G 版的镜头晚一秒抬升，保留原来的视场角和飞行路线，看看花园城什么时候露出云层。
+
+想动手试试，可以在仓库根目录运行下面任一示例，读取镜头里的动作参数。
+
+<details>
+<summary><strong>Python 3 · 找到汽水罐落下的那一拍</strong></summary>
+
+只用 Python 标准库。
+
+```sh
+python works/bop-soda/shot.py
+```
+
+依次看第 31 拍的圆阵角度、第 31.75 拍的镜头位置和第 32 拍的主罐跳高。按 128 BPM 计算，第 32 拍刚好落在第 15 秒。
+
+</details>
+
+<details>
+<summary><strong>Node.js · 对比列车和缆车的跟拍轨迹</strong></summary>
+
+两个模块只计算轨迹，无需安装 Three.js。
+
+```sh
+node --input-type=module -e "import {shot} from './works/summer-wind/shot.mjs'; console.log(shot(39), shot(42))"
+node --input-type=module -e "import {shot} from './works/cloud-valley/shot.mjs'; console.log(shot(25), shot(28))"
+```
+
+在每个采样点，用相机位置 `eye` 减去主体位置 `subject`，就能看出相机相对车厢怎么移动。`aim` 是瞄点，`fov` 是垂直视场角，单位为度。
+
+</details>
+
+## 创作 Skills
+
+从[完整 Skills 索引](skills/README.md)按作品查找，也可以直接从手头的问题开始。
+
+| 任务 | 可复用的 Skills |
+| --- | --- |
+| 场景 | [立体几何](skills/threejs-living-book/SKILL.md) · [树木](skills/threejs-breeze-trees/SKILL.md) · [材质与光影](skills/threejs-scenic-materials/SKILL.md) |
+| 动态 | [镜头运动](skills/threejs-scenic-camera/SKILL.md) · [风雨与海浪](skills/threejs-nature-motion/SKILL.md) · [配乐与卡点](skills/video-music-direction/SKILL.md) |
+| 后期 | [音画复核](skills/scenic-film-review/SKILL.md) · [教程动效](skills/motion-language-studio/SKILL.md) |
+| 封面 | [封面设计](skills/wechat-article-cover/SKILL.md) · [多比例重排](skills/wechat-cover-reframe/SKILL.md) |
+
+## 素材来源
+
+- 渔船采用 Poly by Google 的 [Boat](https://poly.pizza/m/d2QPCNGeGp3)，按 [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) 署名。调整了几何结构、配色和舱窗玻璃，并为新版调整灯光与材质。
+- 飞艇采用 Innerscene Corp 的 [Airship Blimp](https://www.innerscene.com/tools/library/3d-parts/airship-blimp-c24324d5)，原模型标记为 CC0，成片调整了艇身、配色和运动。
+- Skills 中的第三方许可见 [Three.js](skills/threejs-breeze-trees/assets/tree/LICENSE) 和 [ReelCue](skills/video-music-direction/references/reelcue/LICENSE)。
+
+---
+
+<p align="center">
+  <a href="https://github.com/AIT-Community">AIT Community</a> · <a href="https://github.com/AIT-Community/code-to-video/issues">反馈建议</a> · <a href="README.md">English</a>
+</p>

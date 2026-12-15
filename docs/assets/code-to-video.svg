@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1500 400" width="1500" height="400" role="img" aria-labelledby="title desc">
+  <title id="title">Code to Video · AIT Community</title>
+  <desc id="desc">A red electric train crosses a sea bridge as sunlight breaks through the clouds, above a film editing timeline.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1500" height="400" rx="24"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#307eac"/><stop offset=".58" stop-color="#92d8da"/><stop offset="1" stop-color="#ffdeac"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0.15" y2="1">
+      <stop stop-color="#68d1c4"/><stop offset=".47" stop-color="#18a7b0"/><stop offset="1" stop-color="#07547a"/>
+    </linearGradient>
+    <linearGradient id="night">
+      <stop stop-color="#081c35"/><stop offset=".34" stop-color="#0a2743"/><stop offset=".48" stop-color="#0c3555" stop-opacity=".95"/>
+      <stop offset=".59" stop-color="#0c4063" stop-opacity=".5"/><stop offset=".74" stop-color="#0a5473" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".15" y2="1">
+      <stop stop-color="#153952"/><stop offset=".56" stop-color="#346881"/><stop offset="1" stop-color="#8ec3c2"/>
+    </linearGradient>
+    <linearGradient id="red" x2="0" y2="1">
+      <stop stop-color="#f95d46"/><stop offset=".66" stop-color="#e04338"/><stop offset="1" stop-color="#ba2530"/>
+    </linearGradient>
+    <pattern id="ticks" width="18" height="22" patternUnits="userSpaceOnUse" y="0">
+      <path d="M1 0v10" stroke="#9edcdd" stroke-width="2"/>
+    </pattern>
+    <g id="gull" fill="none" stroke="#174660" stroke-width="3.3" stroke-linecap="round">
+      <path d="M0 0q13-1 21 10Q25-1 39-5"/>
+    </g>
+    <g id="pier">
+      <path d="M-52 0h104v10H41L19 39v85h-38V39L-41 10h-11Z" fill="#153955"/>
+      <path d="M-39 10h25L2 36v88h-21V39Z" fill="#2c6478"/>
+      <path d="M-39 10h15l17 29v83h-10V39Z" fill="#508792"/>
+      <path d="M-47 3h91v5h-91Z" fill="#46738a"/>
+    </g>
+    <g id="window">
+      <rect width="28" height="28" rx="2.4" fill="#651e29"/>
+      <rect x="2" y="2" width="24" height="23" rx="1.6" fill="url(#glass)"/>
+      <path d="M5 23 16 3h7L12 23Z" fill="#d0f3e6" opacity=".35"/>
+      <path d="M2 9h24" stroke="#13384e" stroke-width="1.6"/>
+    </g>
+    <g id="door">
+      <rect width="23" height="54" fill="#ce3436" stroke="#962f30" stroke-width="1.5"/>
+      <rect x="3" y="4" width="17" height="25" rx="2" fill="#20394a"/>
+      <path d="M5 6h13v20H5z" fill="url(#glass)"/>
+      <path d="M3 34h17" stroke="#ffbd76" stroke-width="2"/>
+    </g>
+    <g id="bogie">
+      <rect x="-18" y="0" width="43" height="10" fill="#172635"/>
+      <circle cx="-10" cy="10" r="7" fill="#0b233c"/><circle cx="17" cy="10" r="7" fill="#0b233c"/>
+      <path d="M-12 9h31" fill="none" stroke="#4b6070" stroke-width="3"/>
+    </g>
+    <g id="car">
+      <use xlink:href="#bogie" x="45" y="61"/><use xlink:href="#bogie" x="200" y="61"/>
+      <rect x="4" y="54" width="235" height="12" rx="3" fill="#182b3e"/>
+      <rect x="0" y="0" width="244" height="61" rx="5" fill="url(#red)"/>
+      <path d="M2 4Q3-3 10-3H234Q241-3 243 4Z" fill="#293f52"/>
+      <path d="M9-3h227M2 5h240" stroke="#ffdf9e" stroke-width="2"/>
+      <path d="M0 39h244v4H0z" fill="#ffd68a"/>
+      <path d="M1 56h242" stroke="#862734" stroke-width="3"/>
+      <use xlink:href="#door" x="9" y="7"/><use xlink:href="#door" x="211" y="7"/>
+      <use xlink:href="#window" x="39" y="8"/><use xlink:href="#window" x="73" y="8"/>
+      <use xlink:href="#window" x="107" y="8"/><use xlink:href="#window" x="141" y="8"/>
+      <use xlink:href="#window" x="175" y="8"/>
+      <path d="M51-5h38l-4-6H55zm103 0h38l-4-6h-30z" fill="#374f61"/>
+      <path d="M117 48h10" stroke="#fee0a0" stroke-width="2.3"/>
+    </g>
+    <g id="pantograph" fill="none" stroke="#17344c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-21 0h44L-2-16l27-16H-7M-10-31h39M12-4l-20-12 24-14"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1500" height="304" fill="url(#sky)"/>
+    <circle cx="1140" cy="160" r="107" fill="#fff1c9" opacity=".19"/>
+    <circle cx="1140" cy="160" r="89" fill="#ffefb6"/>
+    <!-- Layered clouds over the far headland. -->
+    <path d="M728 171q36-35 73-22 1-26 27-25 5-32 39-26 17-41 52-33 40 6 46 48 35-4 44 28 29-2 42 20l-9 7-329 11z" fill="#cde7de"/>
+    <path d="M750 160q23-14 64-11 4-29 24-21 13-38 48-18 0-20 19-28 27-11 49 1-26-31-58-16-23 8-28 31-30-8-44 25-22-3-32 19-29-1-42 18z" fill="#fff5db"/>
+    <path d="M1174 133q28-21 60-19 4-17 23-15 10-27 41-21 14-44 66-39 29 2 47 30 21-5 34 9 32-37 78-30v110l-350-12z" fill="#d4ece4"/>
+    <path d="M1174 133q24-18 60-19 3-18 25-16 11-27 39-20 14-47 67-39 32 6 45 30 20-6 35 9 22-29 70-30v20q-30-13-63 28-16-12-41-1-31-40-62-31-31 5-48 35-23-6-36 13-12-4-23 10Z" fill="#fff7e2"/>
+    <g fill="#fef5d7" opacity=".84">
+      <path d="M994 143h132l-42 4h-94zm92-9h161l-47 4h-106zM750 67l141-7-45 7zM1209 22l120-5-47 5z"/>
+      <path d="M1245 165l269-9v8l-228 4zM858 183l234-8-93 8z"/>
+    </g>
+    <use xlink:href="#gull" transform="translate(1004 70) scale(.78) rotate(8)"/>
+    <use xlink:href="#gull" transform="translate(1046 47) scale(.5) rotate(-12)"/>
+    <use xlink:href="#gull" transform="translate(966 50) scale(.39) rotate(11)"/>
+    <path d="M640 255 748 205l44 13 65-24 50 32 44 6 40-13 31 17 32-3 55 26 70 35H640z" fill="#559aab"/>
+    <path d="m1000 285 92-23 55-26 25 5 74-47 30 21 70-45 35 8 75-59 56 7v166z" fill="#478fa4"/>
+    <path d="M1215 285l43-18 62-9 53-38 43-9 23-34 77-37v157z" fill="#20627b"/>
+    <path d="M609 228l104-32 38 13 65 35 45 4 48 32 100 17H602z" fill="#25677c"/>
+    <rect y="285" width="1500" height="115" fill="url(#sea)"/>
+    <path d="M840 293h290l-81 4H890zm373 8h214l-33 4h-176zm-229 31 83-6 61 3-105 5zm259 19 200-8 58 12-111 1 32 7zM750 380l151-14 70 4-134 8zm265 19 136-15 141 4-69 12z" fill="#1d8195"/>
+    <path d="M1052 291h153l-82 5 50 3-73 2 45 5-89-2 36-6-77-2zm-9 25h65l-30 4 70 2-85 2zm-56 36 160-7-43 5 24 4-77-2z" fill="#f9e4aa" opacity=".92"/>
+    <g stroke="#abf0db" fill="none" stroke-width="3" stroke-linecap="round">
+      <path d="M851 313h64m27-12h17m-88 37h44m140-29h63m-111 37h37m6 0h10m119-34h80m40 20h59m12 0h11m14-11h39"/>
+      <path d="M1191 373h37m47-45h18m-161 42h-70m219 8h81m51-23h59m-545 19h31"/>
+    </g>
+    <!-- The sea bridge, overhead catenary and two-car train share one vanishing slope. -->
+    <g transform="translate(770 280) skewY(-5.5)">
+      <use xlink:href="#pier" transform="translate(70 12) scale(.65 1.1)"/>
+      <use xlink:href="#pier" transform="translate(224 12) scale(.8 1.3)"/>
+      <use xlink:href="#pier" transform="translate(416 12) scale(.93 1.6)"/>
+      <use xlink:href="#pier" transform="translate(653 12) scale(1.1 1.7)"/>
+      <path d="M-34-4H780v22H-34Z" fill="#112f48"/>
+      <path d="M-34 0H780v9H-34Z" fill="#37758a"/>
+      <path d="M-34-2H780" fill="none" stroke="#ffcc8e" stroke-width="3"/>
+      <path d="M-34 11H780" stroke="#0c273e" stroke-width="3"/>
+      <g fill="none" stroke="#1f4660">
+        <path d="M117-3v-128m521 128v-128" stroke-width="5"/>
+        <path d="M113-120h49m473 0h41M117-95l37-25m484 25 35-25" stroke-width="3"/>
+        <path d="M-25-132Q37-120 158-120q259 28 517 0l118 7M-22-107h807" stroke-width="2.1"/>
+        <path d="M159-120v13m90-5v5m337-5v5m89-13v13" stroke-width="1.7"/>
+      </g>
+      <g transform="translate(196 -83)">
+        <use xlink:href="#car"/>
+        <use xlink:href="#car" x="251"/>
+        <path d="M246 9h4v43h-4Z" fill="#10293f"/>
+        <use xlink:href="#pantograph" transform="translate(119 -5) scale(.85 .62)"/>
+        <use xlink:href="#pantograph" transform="translate(370 -5) scale(.85 .62)"/>
+        <path d="M-34 8q0-7 9-7H2v60h-36Z" fill="#9c2832"/>
+        <path d="M-37 4q3-7 9-7H5l-3 8h-39z" fill="#223e56"/>
+        <path d="M-31 11H-3v24h-28Z" fill="#132e46"/>
+        <path d="M-29 14h10v17h-10zm13 0h11v17h-11Z" fill="#5692a1"/>
+        <path d="M-34 39H1v4h-35z" fill="#ffb76f"/>
+        <circle cx="-26" cy="48" r="4.2" fill="#fff1b6"/><circle cx="-7" cy="48" r="4.2" fill="#fff1b6"/>
+        <path d="M-30 60H0v7h-30z" fill="#172e47"/>
+      </g>
+    </g>
+    <path d="M820 360q43-10 73-5l-29 4 51 5-96 3 36-5zm295 22 43-5 63 1-29 5 49 2-97 4 21-4zm230-13 58-4 44 4-56 1 26 4-112 3z" fill="#57c4c0"/>
+    <rect width="1500" height="400" fill="url(#night)"/>
+    <!-- Wordmark and edit cursor. -->
+    <g font-family="Arial, Helvetica, sans-serif">
+      <g transform="translate(76 80)" stroke="#5de1d2" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M11 3 0 16l11 13m32-26 11 13-11 13"/>
+        <path d="M22 4v24l16-12z" fill="#ff9566" stroke="none"/>
+      </g>
+      <text x="150" y="105" fill="#a6e6df" font-size="23" font-weight="700" letter-spacing="5.5">AIT COMMUNITY</text>
+      <text x="69" y="232" font-size="112" letter-spacing="-6" font-weight="700" fill="#fff9ec">Code <tspan fill="#ff986b">to</tspan> Video</text>
+    </g>
+    <g transform="translate(78 286)">
+      <rect width="566" height="16" fill="url(#ticks)" opacity=".64"/>
+      <path d="M0 0h566" stroke="#a2dfdf" stroke-width="2" opacity=".48"/>
+      <path d="M0 0h242" stroke="#58d9ca" stroke-width="4"/>
+      <path d="M234-16h16v11l-8 8-8-8z" fill="#ff9566"/>
+      <path d="M242 0v25" stroke="#ff9566" stroke-width="3"/>
+    </g>
+  </g>
+</svg>
