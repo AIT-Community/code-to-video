@@ -1,0 +1,4 @@
+interface:
+  display_name: "风与动物"
+  short_description: "让微缩风景里的草木、水面和动物按同一时钟自然地先后响应"
+  default_prompt: "请用 $threejs-nature-motion 设计场景的微风和动物动作。"

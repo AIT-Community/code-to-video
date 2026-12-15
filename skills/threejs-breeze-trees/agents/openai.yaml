@@ -1,0 +1,4 @@
+interface:
+  display_name: "微风中的树"
+  short_description: "用 Three.js 生成垂柳和阔叶树，逐片建叶并联动枝梢、树影与倒影"
+  default_prompt: "用 $threejs-breeze-trees 做一棵随微风轻摆的树，并检查固定远景下的效果。"

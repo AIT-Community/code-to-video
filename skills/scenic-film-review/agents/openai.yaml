@@ -1,0 +1,4 @@
+interface:
+  display_name: "风景成片验收"
+  short_description: "检查风景视频的编码、循环点、动作、镜头和声音并定位返修环节"
+  default_prompt: "请用 $scenic-film-review 检查风景成片及循环接缝。"

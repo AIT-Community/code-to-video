@@ -1,0 +1,4 @@
+interface:
+  display_name: "风景镜头"
+  short_description: "编排从左到右的远景横移或正面起停环绕，检查机位、景别与循环衔接"
+  default_prompt: "请用 $threejs-scenic-camera 做从左到右横看的完整远景，固定景别，保留全景。"

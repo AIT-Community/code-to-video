@@ -1,0 +1,4 @@
+interface:
+  display_name: "微缩风景光影与材质"
+  short_description: "为 Three.js 风景制作水岸倒影、分枝花木、石材表面与远景空气层次"
+  default_prompt: "用 $threejs-scenic-materials 打磨这幅微缩风景的植被、石岸和水面，在同一机位核对材质与层次。"
