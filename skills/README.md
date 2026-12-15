@@ -4,8 +4,13 @@
 
 | 作品 | 创作中用到的技能 |
 | --- | --- |
+| [BOP! 汽水广告](../works/bop-soda/prompt.md) | [配乐与动作对拍](video-music-direction/SKILL.md) · [教学封面](wechat-article-cover/SKILL.md) · [多比例重排](wechat-cover-reframe/SKILL.md) |
 | [风经过的夏天](../works/summer-wind/prompt.md) | [几何](threejs-living-book/SKILL.md) · [运镜](threejs-scenic-camera/SKILL.md) · [配乐](video-music-direction/SKILL.md) · [音画复核](scenic-film-review/SKILL.md) · [教程动效](motion-language-studio/SKILL.md) |
 | [云海上的山城](../works/cloud-valley/prompt.md) | [几何](threejs-living-book/SKILL.md) · [树木](threejs-breeze-trees/SKILL.md) · [运镜](threejs-scenic-camera/SKILL.md) · [配乐](video-music-direction/SKILL.md) |
+
+### 试一段卡点
+
+在仓库根目录运行 `python works/bop-soda/shot.py`，只需 Python 标准库。看第 31 拍的圆阵角度、第 31.75 拍的镜头位置和第 32 拍的主罐跳高。想听同一段的底鼓与开罐声，可以[生成原配乐和混音](../works/bop-soda/prompt.md#用代码听两版声音)。
 
 ### 试一段跟拍
 

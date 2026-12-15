@@ -1,6 +1,14 @@
 # code-to-video
 用代码制作视频。先看动图，再从感兴趣的镜头进入提示词、示例代码和 [Skills 索引](skills/README.md)。
 
+## 汽水罐怎么踩上鼓点
+
+| BOP! SOUND SODA · 6.3 Astra | 30 秒广告里的 64 拍 |
+| :---: | :--- |
+| [![七罐汽水旋转后停住，镜头推向笑脸，橙罐带着两罐汽水从黑胶上弹起](works/bop-soda/bop-soda.gif)](works/bop-soda/prompt.md) | **先看橙罐的底部。**<br>鼓点落下时，它刚好碰到唱片。再看两边的罐子，弹跳晚了约 88 毫秒。<br><br>[▶ B 站教程与正片](https://www.bilibili.com/video/BV1FRC9z7EzF/) · [从 00:30 看正片](https://www.bilibili.com/video/BV1FRC9z7EzF/?t=30)<br><br>[完整提示词与制作拆解](works/bop-soda/prompt.md)<br>[八拍动作代码](works/bop-soda/shot.py) · [原配乐合成代码](works/bop-soda/music.py) |
+
+动图截自正片第 13.2–16.8 秒，保持原速。听 B 站正片的第 15 秒，底鼓和开罐声一起回来。
+
 ## 大世界怎么拍
 
 一座海岛，十三个镜头。一座山城，十个镜头。每部短片都用 Three.js 搭一张完整的地图，再在地图里换机位。看下面的两次跟拍，留意车窗和背景的相对运动。
