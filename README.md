@@ -3,15 +3,44 @@
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="#quick-start">Quick start</a> · <a href="#wechat-group">WeChat group</a> · <a href="#credits">Credits</a>
+  <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="#miniatures">Miniatures</a> · <a href="#quick-start">Quick start</a> · <a href="#wechat-group">WeChat group</a> · <a href="#credits">Credits</a>
 </p>
 
 <p align="center">Short films made with code. Select a GIF to see the prompt behind the shot.</p>
 
 <p align="center">
-  <a href="#winter-in-changchun"><img src="docs/assets/loops.svg" alt="Browse 6 GIF previews"></a>
+  <a href="#miniatures"><img src="docs/assets/loops.svg" alt="19 GIF previews across the collection"></a>
   <a href="#sky-voyage"><img src="docs/assets/audio.svg" alt="Watch 2 MP4 clips with sound"></a>
   <a href="#creative-skills"><img src="docs/assets/skills.svg" alt="Explore 11 creative Skills"></a>
+</p>
+
+## Miniatures
+
+**Open the book and a seaside village rises from the page.** Unroll the scroll to see a mountain emerge from ink. Drop the needle and watch a bell pavilion take shape before the record finishes its first turn.
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="works/miniatures/aegean-breeze/prompt.md"><img src="works/miniatures/aegean-breeze/aegean-breeze.gif" width="100%" alt="A blue door and a sail in the bay"></a><br>
+      <a href="works/miniatures/aegean-breeze/prompt.md"><strong>Aegean Breeze</strong></a><br>
+      <sub>A blue door and a sail in the bay</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="works/miniatures/jade-snow/prompt.md"><img src="works/miniatures/jade-snow/jade-snow.gif" width="100%" alt="Ink spreads and clouds part above the bridge"></a><br>
+      <a href="works/miniatures/jade-snow/prompt.md"><strong>Jade Dragon Snow Mountain</strong></a><br>
+      <sub>Ink spreads and clouds part above the bridge</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="works/miniatures/snow-vinyl/prompt.md"><img src="works/miniatures/snow-vinyl/snow-vinyl.gif" width="100%" alt="A snowy garden appears as the record turns"></a><br>
+      <a href="works/miniatures/snow-vinyl/prompt.md"><strong>Snow on Vinyl</strong></a><br>
+      <sub>A snowy garden appears as the record turns</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="works/miniatures/README.md"><strong>Explore all 13 miniatures and their prompts →</strong></a><br>
+  <sub>5 pop-up books · 6 handscrolls · 2 tabletop scenes · <a href="works/miniatures/README.md#素材署名">Credits</a></sub>
 </p>
 
 ## Winter in Changchun

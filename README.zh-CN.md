@@ -3,15 +3,44 @@
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <strong>简体中文</strong> · <a href="#快速上手">快速上手</a> · <a href="#微信交流群">微信交流群</a> · <a href="#素材来源">素材来源</a>
+  <a href="README.md">English</a> · <strong>简体中文</strong> · <a href="#纸上微景">纸上微景</a> · <a href="#快速上手">快速上手</a> · <a href="#微信交流群">微信交流群</a> · <a href="#素材来源">素材来源</a>
 </p>
 
 <p align="center">用代码拍短片。点开动图，看镜头背后的提示词和做法。</p>
 
 <p align="center">
-  <a href="#雪落长春"><img src="docs/assets/loops.svg" alt="浏览 6 张动图"></a>
+  <a href="#纸上微景"><img src="docs/assets/loops.svg" alt="作品集共 19 张动图"></a>
   <a href="#潮起云航"><img src="docs/assets/audio.svg" alt="观看 2 段有声 MP4"></a>
   <a href="#创作-skills"><img src="docs/assets/skills.svg" alt="查看 11 个创作 Skills"></a>
+</p>
+
+## 纸上微景
+
+**翻开一本书，白房子和海湾从书页上立起来。** 换成手卷，雪山从淡墨里显出来。再把针落到唱片上，第一圈还没转完，湖边已经有了一座钟亭。
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="works/miniatures/aegean-breeze/prompt.md"><img src="works/miniatures/aegean-breeze/aegean-breeze.gif" width="100%" alt="蓝门、白帆与掀起的裙角"></a><br>
+      <a href="works/miniatures/aegean-breeze/prompt.md"><strong>海边旅行</strong></a><br>
+      <sub>蓝门、白帆与掀起的裙角</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="works/miniatures/jade-snow/prompt.md"><img src="works/miniatures/jade-snow/jade-snow.gif" width="100%" alt="墨迹铺开，云散后看见雪峰"></a><br>
+      <a href="works/miniatures/jade-snow/prompt.md"><strong>陪你等到雪山</strong></a><br>
+      <sub>墨迹铺开，云散后看见雪峰</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="works/miniatures/snow-vinyl/prompt.md"><img src="works/miniatures/snow-vinyl/snow-vinyl.gif" width="100%" alt="唱针落下，雪岸沿唱片长出"></a><br>
+      <a href="works/miniatures/snow-vinyl/prompt.md"><strong>松亭听雪</strong></a><br>
+      <sub>唱针落下，雪岸沿唱片长出</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="works/miniatures/README.md"><strong>看全部 13 部微景与完整提示词 →</strong></a><br>
+  <sub>5 部立体书 · 6 部手卷 · 2 部桌面微景 · <a href="works/miniatures/README.md#素材署名">素材署名</a></sub>
 </p>
 
 ## 雪落长春
