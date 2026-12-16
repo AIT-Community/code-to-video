@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="docs/assets/code-to-video.svg" width="100%" alt="Code to Video · AIT Community">
+  <a href="https://ait-community.github.io/code-to-video/"><img src="docs/assets/code-to-video.svg" width="100%" alt="Code to Video · AIT Community"></a>
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <strong>简体中文</strong> · <a href="#纸上微景">纸上微景</a> · <a href="#快速上手">快速上手</a> · <a href="#微信交流群">微信交流群</a> · <a href="#素材来源">素材来源</a>
+  <a href="README.md">English</a> · <strong>简体中文</strong> · <a href="https://ait-community.github.io/code-to-video/"><strong>在线展厅</strong></a> · <a href="#纸上微景">纸上微景</a> · <a href="#快速上手">快速上手</a> · <a href="#微信交流群">微信交流群</a> · <a href="#素材来源">素材来源</a>
 </p>
 
 <p align="center">用代码拍短片。点开动图，看镜头背后的提示词和做法。</p>

@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="docs/assets/code-to-video.svg" width="100%" alt="Code to Video · AIT Community">
+  <a href="https://ait-community.github.io/code-to-video/"><img src="docs/assets/code-to-video.svg" width="100%" alt="Code to Video · AIT Community"></a>
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="#miniatures">Miniatures</a> · <a href="#quick-start">Quick start</a> · <a href="#wechat-group">WeChat group</a> · <a href="#credits">Credits</a>
+  <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="https://ait-community.github.io/code-to-video/"><strong>Film gallery</strong></a> · <a href="#miniatures">Miniatures</a> · <a href="#quick-start">Quick start</a> · <a href="#wechat-group">WeChat group</a> · <a href="#credits">Credits</a>
 </p>
 
 <p align="center">Short films made with code. Select a GIF to see the prompt behind the shot.</p>

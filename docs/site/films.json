@@ -1,0 +1,919 @@
+[
+  {
+    "id": "sky-voyage/astra-6.3",
+    "title": "潮起云航",
+    "subtitle": "Astra 6.3 飞越悬庭 G 版",
+    "seconds": 30,
+    "fps": 24,
+    "engine": "Three.js",
+    "blurb": "穿过飞艇群，贴近向阳的石拱，沿空中花园绕进树冠与庭院之间。",
+    "story": "这里展示 G 版绕城镜头，B 站收录的是 F 版远景。对比第 20 秒，F 版刚从云间露出树冠，G 版已飞到石拱前。两版沿用同一段配乐。",
+    "shots": [
+      [
+        "00:00",
+        "风浪切碎了舱窗映在水面的暖光。"
+      ],
+      [
+        "00:01",
+        "第一秒结束就离开渔船，逐渐升高，约第 9 秒穿出云层。"
+      ],
+      [
+        "00:09",
+        "从飞艇侧下方通过，两侧艇群分开，露出空中花园城。"
+      ],
+      [
+        "00:18",
+        "沿向阳面绕过石拱和露台，升到外墙上方，最后退开看清树冠与引水桥。"
+      ]
+    ],
+    "tips": [
+      [
+        "把时间留给绕城",
+        "第 1 秒开始爬升，约第 9 秒出云，留出最后 12 秒贴近建筑。风雨转到暖光，全程保持镜头连续。"
+      ],
+      [
+        "沿石拱转弯",
+        "固定 44° 垂直视场角，沿向阳面绕行约 112°。让近处塔楼先掠过，视线始终落在主树与内庭上。"
+      ],
+      [
+        "让船灯贴着波面走",
+        "光源跟随舱窗，以窗户朝向相机的水平方向拉出光带，再用真实波面上的高光和风浪把它切碎。"
+      ]
+    ],
+    "skills": [
+      "threejs-scenic-camera",
+      "threejs-scenic-materials",
+      "threejs-breeze-trees",
+      "threejs-living-book",
+      "video-music-direction"
+    ],
+    "bili": "https://www.bilibili.com/video/BV1fZC9z5Eig/",
+    "videoLabel": "B 站 F 版远景",
+    "start": 0,
+    "sources": [
+      [
+        "场景环绕检查工具",
+        "skills/threejs-scenic-camera/assets/orbit.mjs"
+      ],
+      [
+        "船灯与水线做法",
+        "skills/threejs-scenic-materials/references/squall-lighting.md"
+      ]
+    ],
+    "slug": "astra63",
+    "category": "奇幻旅程",
+    "clipStart": 20,
+    "frames": [
+      0.5,
+      5,
+      14,
+      24
+    ],
+    "lead": "穿过飞艇群，绕进云海上的空中花园。",
+    "alt": "三艘飞艇驶向云海中生长着巨树的悬空古城",
+    "version": "Astra 6.3",
+    "clip": "works/sky-voyage/astra-6.3/sky-voyage-astra-6.3-preview.mp4"
+  },
+  {
+    "id": "summer-wind",
+    "title": "风经过的夏天",
+    "subtitle": "海上列车",
+    "seconds": 60,
+    "fps": 30,
+    "engine": "Three.js / WebGL",
+    "blurb": "从雏菊上的蝴蝶切到海边车站，贴着浪尖追一列红色列车。",
+    "story": "站台长椅上，草帽的两条红丝带被风吹起。再见到它时，帽子已经在车厢里，丝带垂了下来。全片用 13 个机位，沿着风走过同一座海岛。",
+    "shots": [
+      [
+        "00:00",
+        "从浪谷看远岛，切到花心上振翅的蝴蝶，再从风车旁望向海边小镇。"
+      ],
+      [
+        "00:16",
+        "风铃纸签轻转，站台长椅上草帽的红丝带随风扬起。"
+      ],
+      [
+        "00:28",
+        "列车进站，贴着轮轴掠过。从车厢里的草帽移焦到窗外的海。"
+      ],
+      [
+        "00:39",
+        "从海面跟拍列车过桥，再切到高空俯拍。落日下又听见那只风铃。"
+      ]
+    ],
+    "tips": [
+      [
+        "让列车超过相机",
+        "过桥的 5 秒里，相机沿桥前进 21 米，瞄点一直在列车组原点前方 6 米。车头驶出画面后，车窗仍从眼前掠过。"
+      ],
+      [
+        "把机位拉开",
+        "过桥时镜头离海面约 1.1 米，下一镜直接切到桥上方约 75 米，铁路斜穿深海与浅滩。"
+      ],
+      [
+        "把车轮声留出来",
+        "第 32 至 39 秒先压低吉他，再随镜头进车厢收住机械声。约第 56.7 秒，最后一次拨弦与风铃重叠。"
+      ]
+    ],
+    "skills": [
+      "threejs-scenic-camera",
+      "threejs-living-book",
+      "video-music-direction",
+      "scenic-film-review",
+      "motion-language-studio"
+    ],
+    "bili": "https://www.bilibili.com/video/BV1EfC9zyEkz/",
+    "videoLabel": "B 站教程与正片",
+    "start": 80,
+    "sources": [
+      [
+        "列车位置与低机位跟拍",
+        "works/summer-wind/shot.mjs#L3-L19"
+      ],
+      [
+        "共用工具，检查景物厚度",
+        "skills/threejs-living-book/scripts/solid-check.mjs"
+      ]
+    ],
+    "slug": "summer-wind",
+    "category": "风景漫游",
+    "clipStart": 37,
+    "frames": [
+      8,
+      17,
+      35,
+      49
+    ],
+    "lead": "循着风铃声，在浪尖上追一列驶向灯塔的红色列车。",
+    "alt": "红色列车驶过碧海上的长桥",
+    "version": ""
+  },
+  {
+    "id": "changchun-winter",
+    "title": "雪落长春",
+    "subtitle": "从地图飞进四亭桥",
+    "seconds": 64,
+    "fps": 30,
+    "engine": "Three.js / GLSL",
+    "blurb": "沿电车轨道落进雪街，再看金色粒子从地图上勾出四亭桥。",
+    "story": "盯住四亭桥围出的那块水面。周围的路网逐渐消失，水面四角依然对得上。等金光从亭檐退去，相机已经在顺着石桥往前走。",
+    "shots": [
+      [
+        "00:00",
+        "从冬游图落到 54 路站台，迎面掠过车头，再回望墙上的“长春”。"
+      ],
+      [
+        "00:18.8",
+        "借墙上红字接到长影楼顶的招牌，沿台阶推进到门廊灯下。"
+      ],
+      [
+        "00:30",
+        "退回地图，选中南湖。金光沿石栏升上亭檐，镜头穿进第一座亭子。"
+      ],
+      [
+        "00:46.15",
+        "檐下阳光接到朝夕水岸的白色风车房，越过蓝冰看向远山和塔楼。"
+      ]
+    ],
+    "tips": [
+      [
+        "两台相机对齐",
+        "先对齐地标朝向，再匹配取景范围。第 35.7 秒，机位高 49 米，垂直视场角为 38°，显影才到约 66%。"
+      ],
+      [
+        "沿亭檐聚光",
+        "用相邻像素的亮度差和深度差找出桥栏与檐角。网页的 13.9 万个点和轮廓亮边共用同一套显影时间。"
+      ],
+      [
+        "换景不断奏",
+        "90 BPM 的 24 个四拍小节刚好铺满 64 秒。音乐一路延续，车铃和冰响各自对准画面。"
+      ]
+    ],
+    "skills": [
+      "photoreal-tourism",
+      "threejs-scenic-camera",
+      "video-music-direction",
+      "scenic-film-review"
+    ],
+    "bili": "https://www.bilibili.com/video/BV1zjUuzAEWX/",
+    "videoLabel": "B 站正片",
+    "start": 0,
+    "sources": [
+      [
+        "四亭桥机位与显影进度",
+        "works/changchun-winter/shot.mjs#L4-L57"
+      ],
+      [
+        "轮廓与显影着色器",
+        "works/changchun-winter/reveal.mjs#L16-L40"
+      ],
+      [
+        "金色粒子的飞行轨迹",
+        "works/changchun-winter/reveal.mjs#L107-L166"
+      ]
+    ],
+    "slug": "changchun-winter",
+    "category": "城市文旅",
+    "clipStart": 32,
+    "frames": [
+      12.5,
+      22,
+      35.7,
+      53
+    ],
+    "lead": "从冬游图飞进雪街，沿 54 路电车的轨迹看长春。",
+    "alt": "南湖四亭桥的红柱和覆雪的亭檐",
+    "version": ""
+  },
+  {
+    "id": "bop-soda",
+    "title": "BOP! SOUND SODA",
+    "subtitle": "让汽水罐踩上鼓点",
+    "seconds": 30,
+    "fps": 60,
+    "engine": "Python / OpenGL",
+    "blurb": "七罐汽水忽然悬停，镜头冲向笑脸，下一拍橙罐落在黑胶上。",
+    "story": "把声音关掉，试着猜底鼓在哪一拍回来。橙罐的底沿刚碰到唱片，罐身就压扁了一点。两边的罐子晚了约 88 毫秒才跟着跳。",
+    "shots": [
+      [
+        "00:00",
+        "拉环弹开，气泡冲出。镜头拉远，三罐汽水轮流起跳。"
+      ],
+      [
+        "00:11.25",
+        "七罐围着笑脸越转越快，忽然停住，只剩笑脸和相机还在动。"
+      ],
+      [
+        "00:15",
+        "底鼓与开罐声同时落下，橙罐从唱片反弹，两侧的罐子向外展开。"
+      ],
+      [
+        "00:26.25",
+        "青柠、蓝莓、血橙一拍一罐落位，一起向左给字标让出位置。"
+      ]
+    ],
+    "tips": [
+      [
+        "让音乐和画面同拍",
+        "128 BPM 下每拍占 28.125 帧。用帧号计算绝对拍数，逐拍取整会让 64 拍少掉 8 帧。"
+      ],
+      [
+        "让重拍更重",
+        "从零开始数拍，抽掉第 31 拍的底鼓，音乐增益降到 0.018。到第 32 拍，底鼓和开罐声一起回来。"
+      ],
+      [
+        "给罐子一点弹性",
+        "着地时纵向缩到原高的 94.8%，横向同步撑开。把左右罐的弹跳错开 0.187 拍，形成回应。"
+      ]
+    ],
+    "skills": [
+      "video-music-direction",
+      "wechat-article-cover",
+      "wechat-cover-reframe"
+    ],
+    "bili": "https://www.bilibili.com/video/BV1FRC9z7EzF/",
+    "videoLabel": "B 站教程与正片",
+    "start": 30,
+    "sources": [
+      [
+        "圆阵和落地的八拍动作",
+        "works/bop-soda/shot.py#L35-L79"
+      ],
+      [
+        "鼓点与合成配乐",
+        "works/bop-soda/music.py#L17-L100"
+      ],
+      [
+        "导出纯音乐和混音",
+        "works/bop-soda/music.py#L541"
+      ]
+    ],
+    "slug": "bop-soda",
+    "category": "创意广告",
+    "clipStart": 10,
+    "frames": [
+      10,
+      13.2,
+      16.5,
+      28
+    ],
+    "lead": "七罐汽水在空中停住一拍，等底鼓回来再一起落地。",
+    "alt": "三罐彩色汽水在蓝色背景前跃起",
+    "version": ""
+  },
+  {
+    "id": "cloud-valley",
+    "title": "云海上的山城",
+    "subtitle": "红缆车越过湖湾",
+    "seconds": 60,
+    "fps": 30,
+    "engine": "Three.js",
+    "blurb": "沿花坡降到湖边，跟上红缆车，看背后的钟楼和红瓦一排排露出来。",
+    "story": "看缆车的窗沿。车厢在画面里几乎没挪地方，背后的屋顶却一直在走。十个机位共享一张山城地图，钟楼、湖心岛和索道始终能互相指路。",
+    "shots": [
+      [
+        "00:00",
+        "越过山脊看清湖湾，再沿半岛推向绿顶钟楼和码头。"
+      ],
+      [
+        "00:12",
+        "贴着南岸花坡横移，焦点落在花穗上，远处的湖水化成一片蓝。"
+      ],
+      [
+        "00:22.5",
+        "从红缆车侧面跟拍，逐渐让出背后的红屋顶，再降到水面看倒影。"
+      ],
+      [
+        "00:41.25",
+        "穿过湖心岛的松枝看雪峰，迎着落日升高拉远。"
+      ]
+    ],
+    "tips": [
+      [
+        "把相机挂在车厢旁",
+        "每帧先算车厢坐标，再把相机横向偏移从 10.6 米拉到 15.9 米。始终保持 44° 视场角，给山城留出空间。"
+      ],
+      [
+        "让观众靠近花穗",
+        "先在约 1 米高的坡面横移 1.8 米，再把相机降到离地 0.84 米，对焦 3 米外的花朵。"
+      ],
+      [
+        "用声音引出缆车",
+        "先留约 1.2 秒山风，钢琴随后进入。第 16 秒前后弦乐渐起，到 22.5 秒再切给缆车。"
+      ]
+    ],
+    "skills": [
+      "threejs-scenic-camera",
+      "threejs-breeze-trees",
+      "threejs-living-book",
+      "video-music-direction"
+    ],
+    "bili": "https://www.bilibili.com/video/BV1P2C9zXE5H/",
+    "videoLabel": "B 站教程与正片",
+    "start": 55,
+    "sources": [
+      [
+        "缆绳下垂与车厢摆动",
+        "works/cloud-valley/shot.mjs#L3-L16"
+      ],
+      [
+        "跟拍偏移与瞄点",
+        "works/cloud-valley/shot.mjs#L19-L33"
+      ]
+    ],
+    "slug": "cloud-valley",
+    "category": "风景漫游",
+    "clipStart": 22,
+    "frames": [
+      7,
+      12,
+      27.8,
+      58
+    ],
+    "lead": "跟着红缆车越过湖湾，钟楼和山城在车窗后渐渐展开。",
+    "alt": "雪山下的红缆车，湖畔是红瓦小镇",
+    "version": ""
+  },
+  {
+    "id": "sky-voyage/astra-6.2",
+    "title": "潮起云航",
+    "subtitle": "Astra 6.2 雷云后的群岛",
+    "seconds": 30,
+    "fps": 24,
+    "engine": "Three.js",
+    "blurb": "小渔船在雷雨里起伏。越过云层，一艘飞艇驶向落日下的群岛。",
+    "story": "前 12 秒，观众跟着渔船在浪里颠簸。等镜头穿过云隙，飞艇从头顶缓缓掠过，群岛始终留在远处。借这一近一远，云海的尺度才显出来。",
+    "shots": [
+      [
+        "00:00",
+        "跟着小渔船起伏，闪电先照亮积雨云，再在水面闪过。"
+      ],
+      [
+        "00:12",
+        "离船上升，云丝从两侧掠过。夕阳透进云隙，冷灰转为暖金。"
+      ],
+      [
+        "00:20",
+        "飞艇从镜头上方经过，远处岛上的草坡、树和木屋浮出云海。"
+      ]
+    ],
+    "tips": [
+      [
+        "固定焦段穿云",
+        "30 秒里保持 42° 垂直视场角。靠相机抬升、云层遮挡和飞艇的先后经过，让视野逐步打开。"
+      ],
+      [
+        "随浪摆动",
+        "分别采样船头与船尾的波面高度，用高差驱动俯仰。近处的雨点落到当下的波面，再从落点起圈。"
+      ],
+      [
+        "听见云后的空间",
+        "雷声在第 3.80 和 9.82 秒响起，低弦退让。约第 19 秒屋顶露出后，竖琴才在高音区回答。"
+      ]
+    ],
+    "skills": [
+      "threejs-nature-motion",
+      "threejs-scenic-camera",
+      "threejs-scenic-materials",
+      "video-music-direction",
+      "scenic-film-review"
+    ],
+    "bili": "https://www.bilibili.com/video/BV1dNCRzzEwV/",
+    "videoLabel": "B 站 6.2 正片",
+    "start": 0,
+    "sources": [
+      [
+        "共用海面材质示例",
+        "skills/threejs-scenic-materials/assets/seascape.mjs"
+      ],
+      [
+        "本片配乐设计",
+        "skills/video-music-direction/references/storm-example.md"
+      ]
+    ],
+    "slug": "astra62",
+    "category": "奇幻旅程",
+    "clipStart": 20,
+    "frames": [
+      3,
+      18,
+      27
+    ],
+    "lead": "从浪里的渔船一路向上，越过雷云，望见夕阳下的群岛。",
+    "alt": "飞艇飞向夕阳中的群岛",
+    "version": "Astra 6.2",
+    "clip": "works/sky-voyage/astra-6.2/sky-voyage-astra-6.2-preview.mp4"
+  },
+  {
+    "id": "miniatures/aegean-breeze",
+    "slug": "aegean-breeze",
+    "title": "海边旅行",
+    "subtitle": "海风穿过蓝门",
+    "engine": "Three.js",
+    "lead": "蓝门前的裙角被风掀起，海湾另一头的白帆也跟着摇晃。",
+    "story": "视线从白墙下的旅人移向海湾，刚好能追上一阵风。发梢先抬起来，裙角和三角梅再偏向一边。等镜头拉回到书签旁，帆影还在余浪里晃了两下。",
+    "tips": [
+      [
+        "从纸上立起",
+        "右半本压住桌面，封面向左翻。岩岸和白屋依次升高，纸面裁去尚未露出的部分。"
+      ],
+      [
+        "留住风的去向",
+        "镜头沿浅弧只靠近一次，让门前的旅人和外湾的白帆同时留在画里。"
+      ]
+    ],
+    "skills": [
+      "threejs-scenic-camera",
+      "threejs-nature-motion",
+      "threejs-scenic-materials"
+    ],
+    "bili": "",
+    "videoLabel": "",
+    "seconds": 25.5,
+    "fps": 60,
+    "mini": true,
+    "category": "立体书",
+    "sources": [
+      [
+        "相关示例，布料随风摆动",
+        "skills/threejs-nature-motion/assets/fabric.mjs"
+      ]
+    ]
+  },
+  {
+    "id": "miniatures/lake-ripples",
+    "slug": "lake-ripples",
+    "title": "西湖余波",
+    "subtitle": "风过塔影",
+    "engine": "Three.js",
+    "lead": "两阵风穿过三潭印月，柳梢已停，水里的塔檐才慢慢接上。",
+    "story": "看着石塔之间的水路，第一阵风先吹动左岸柳丝，接着揉散塔影。柳梢回弹后，水里的塔身先连成一片，细细的檐线随后浮现。第二阵风轻了许多。",
+    "tips": [
+      [
+        "错开风和水波",
+        "同一处水面比柳梢晚约 1.2 秒达到最强，波纹再用约 2.7 秒消退。"
+      ],
+      [
+        "让倒影跟着镜头",
+        "用镜像相机实时绘制湖岸，只在风带经过的地方扰动水面法线。"
+      ]
+    ],
+    "skills": [
+      "threejs-breeze-trees",
+      "threejs-nature-motion",
+      "threejs-scenic-materials"
+    ],
+    "bili": "",
+    "videoLabel": "",
+    "seconds": 14,
+    "fps": 30,
+    "mini": true,
+    "category": "立体书",
+    "sources": [
+      [
+        "相关示例，水面波纹与落点",
+        "skills/threejs-nature-motion/assets/petal-water.mjs"
+      ]
+    ]
+  },
+  {
+    "id": "miniatures/beijing-dusk",
+    "slug": "beijing-dusk",
+    "title": "天安门广场",
+    "subtitle": "暮色过城楼",
+    "engine": "Three.js",
+    "lead": "红墙与金瓦映着暮光，两群白鸽在旗角上方错身而过。",
+    "story": "视线沿金水桥望向城楼。行人、车流和鸽群各有速度，屋顶的暖光逐渐退去。镜头绕过中轴线，书边和红书签重新入画，广场上的人还在走。",
+    "tips": [
+      [
+        "分出远近",
+        "把旗杆、道路、金水桥和城楼按前后排开，镜头从左侧 17° 转到右侧 17°。"
+      ],
+      [
+        "错开鸽群",
+        "两群白鸽沿不同高度的椭圆飞行，几次振翅后滑翔，屋脊两边留出转弯余地。"
+      ]
+    ],
+    "skills": [
+      "threejs-scenic-camera",
+      "threejs-living-book",
+      "photoreal-tourism"
+    ],
+    "bili": "",
+    "videoLabel": "",
+    "seconds": 13,
+    "fps": 30,
+    "mini": true,
+    "category": "立体书",
+    "sources": [
+      [
+        "相关示例，旗帜的几何与动态",
+        "skills/threejs-nature-motion/assets/flag-cloth.mjs"
+      ]
+    ]
+  },
+  {
+    "id": "miniatures/fox-blossoms",
+    "slug": "fox-blossoms",
+    "title": "花树下的狐狸",
+    "subtitle": "花树下轻蹭",
+    "engine": "Three.js",
+    "lead": "花树从书页间立起，追蝴蝶的小狐狸凑近了熟睡的伙伴。",
+    "story": "浅色狐狸的眼睛先追上蝴蝶，下巴和耳朵才跟过去。它随后低头轻蹭同伴。睡狐始终闭着眼，耳尖却动了一下，白尾梢慢半拍才收拢，水面泛起花瓣落下的涟漪。",
+    "tips": [
+      [
+        "分开身体动作",
+        "颈、耳、脊背与尾巴分别设关节，让睡狐的反应从耳尖传到尾梢。"
+      ],
+      [
+        "等花瓣碰到水",
+        "同一阵风吹动花枝和草尖，花瓣离枝后按落点和触水时刻生成圆波。"
+      ]
+    ],
+    "skills": [
+      "threejs-nature-motion",
+      "threejs-breeze-trees",
+      "threejs-scenic-camera"
+    ],
+    "bili": "",
+    "videoLabel": "",
+    "seconds": 24,
+    "fps": 60,
+    "mini": true,
+    "category": "立体书",
+    "sources": [
+      [
+        "相关示例，花瓣飘落",
+        "skills/threejs-nature-motion/assets/petals.mjs"
+      ],
+      [
+        "相关示例，小狐狸动作",
+        "skills/threejs-nature-motion/assets/cubs.mjs"
+      ]
+    ]
+  },
+  {
+    "id": "miniatures/kingfisher",
+    "slug": "kingfisher",
+    "title": "柳岸飞鸟",
+    "subtitle": "翠鸟落枝",
+    "engine": "Three.js",
+    "lead": "翠鸟沿池面低飞，双爪扣住柳枝，枝梢轻颤着托住它。",
+    "story": "从整本书靠近池心，莲叶旁的鸟影越来越贴近翠鸟。它在亭前转弯，仰身伸爪，落稳后折腕收翅。柳枝还在回摆，镜头已经慢慢退到木桌旁。",
+    "tips": [
+      [
+        "分段收翼",
+        "分别驱动肩、腕和外侧飞羽，先折腕，再让羽片依次搭回背上。"
+      ],
+      [
+        "落脚带动枝梢",
+        "以脚趾抓枝的那一帧作为起点，枝梢先下沉，再逐次减小回弹幅度。"
+      ]
+    ],
+    "skills": [
+      "threejs-nature-motion",
+      "threejs-breeze-trees",
+      "threejs-scenic-camera"
+    ],
+    "bili": "",
+    "videoLabel": "",
+    "seconds": 21.5,
+    "fps": 60,
+    "mini": true,
+    "category": "立体书",
+    "sources": [
+      [
+        "相关示例，翠鸟飞行与落枝",
+        "skills/threejs-nature-motion/assets/kingfisher.mjs"
+      ]
+    ]
+  },
+  {
+    "id": "miniatures/jade-snow",
+    "slug": "jade-snow",
+    "title": "陪你等到雪山",
+    "subtitle": "云开见雪峰",
+    "engine": "Three.js",
+    "lead": "两位旅人走到黑龙潭桥心，云从山脊退开，晨光落上雪线。",
+    "story": "卷杆向外滚，湿墨铺出水岸与桥洞。两位旅人一前一后踏上石桥，先到桥心的人回头指向山顶。脚步停下，云还在移动，直到雪峰完整露出。",
+    "tips": [
+      [
+        "让墨迹对上实体",
+        "用同一组山脊、亭阁和石桥投影定稿，按卷杆内沿裁掉纸面外的部分。"
+      ],
+      [
+        "把山脊连起来",
+        "将当地高程数据采样成连续三角网格，按坡度和朝向区分岩壁、积雪与背光面。"
+      ]
+    ],
+    "skills": [
+      "photoreal-tourism",
+      "threejs-scenic-materials",
+      "threejs-scenic-camera"
+    ],
+    "bili": "",
+    "videoLabel": "",
+    "seconds": 24,
+    "fps": 30,
+    "mini": true,
+    "category": "手卷",
+    "sources": [
+      [
+        "相关示例，固定视点构图测量",
+        "skills/threejs-scenic-camera/assets/framing.mjs"
+      ]
+    ]
+  },
+  {
+    "id": "miniatures/lotus-boat",
+    "slug": "lotus-boat",
+    "title": "荷风入画",
+    "subtitle": "荷塘到晚舟",
+    "engine": "Three.js",
+    "lead": "晨光里的荷塘石桥收回卷中，再展开时摇橹船驶过塔影。",
+    "story": "第一卷的石桥下留了一片水，倒映着桥孔。卷杆合到最窄处，天光由浅青换成粉金。第二卷的船夫摇起橹，船尾的细波慢慢消退，雷峰塔又映回水里。",
+    "tips": [
+      [
+        "把换景藏进合卷",
+        "第 26 至 36 秒收放两卷，在纸面最窄时换照片与装裱，镜头同时回到左前方。"
+      ],
+      [
+        "让橹推动船",
+        "船壳由多道横截面放样，橹绕支点往返，只在桨端入水时给船身推力。"
+      ]
+    ],
+    "skills": [
+      "threejs-scenic-materials",
+      "threejs-nature-motion",
+      "threejs-scenic-camera"
+    ],
+    "bili": "",
+    "videoLabel": "",
+    "seconds": 52,
+    "fps": 30,
+    "mini": true,
+    "category": "手卷",
+    "sources": [
+      [
+        "相关示例，花瓣入水与涟漪",
+        "skills/threejs-nature-motion/assets/petal-water.mjs"
+      ]
+    ]
+  },
+  {
+    "id": "miniatures/cloud-station",
+    "slug": "cloud-station",
+    "title": "云海站",
+    "subtitle": "电车驶入黄昏",
+    "engine": "Three.js",
+    "lead": "红电车沿浅水里的钢轨驶向小站，车厢和水里的窗子一起亮了。",
+    "story": "晴天的卷面合起，再展开时已是黄昏。轨道和站台仍在原处，岸边树叶转黄，车内逐扇亮灯。列车慢慢停稳，水中最后一排亮窗还在轻轻晃动。",
+    "tips": [
+      [
+        "同步车轮和声音",
+        "用行程除以轮半径求转角，轮组经过钢轨接头时触发轮音，减速时节拍自然变稀。"
+      ],
+      [
+        "保留一排亮窗",
+        "用镜像相机同步捕捉车窗，只在浅水表面叠加细短的波纹。"
+      ]
+    ],
+    "skills": [
+      "threejs-scenic-camera",
+      "threejs-scenic-materials",
+      "video-music-direction"
+    ],
+    "bili": "",
+    "videoLabel": "",
+    "seconds": 52,
+    "fps": 30,
+    "mini": true,
+    "category": "手卷",
+    "sources": [
+      [
+        "相关示例，平行移动机位",
+        "skills/threejs-scenic-camera/assets/slide.mjs"
+      ]
+    ]
+  },
+  {
+    "id": "miniatures/fox-seasons",
+    "slug": "fox-seasons",
+    "title": "枕着春风",
+    "subtitle": "从独眠到相依",
+    "engine": "Three.js",
+    "lead": "春日一只赤狐枕尾入睡，秋卷展开，身旁多了一只追蝶的伙伴。",
+    "story": "同一段溪岸让春秋两卷接在一起。开头只有睡狐的胸肋轻轻起伏，秋天多出的浅狐看着蝴蝶，忽然低头蹭了蹭同伴。两只狐狸贴在一起，溪水还在闪。",
+    "tips": [
+      [
+        "对齐同一处草坡",
+        "卷面收到最窄再换装裱，用溪岸和小岛固定两季里狐狸的位置。"
+      ],
+      [
+        "让视线先追上蝴蝶",
+        "眼睛朝向蝴蝶的三维坐标，头部晚约 0.15 秒跟上，近侧耳朵再轻轻偏转。"
+      ]
+    ],
+    "skills": [
+      "threejs-nature-motion",
+      "threejs-breeze-trees",
+      "threejs-scenic-camera"
+    ],
+    "bili": "",
+    "videoLabel": "",
+    "seconds": 52,
+    "fps": 30,
+    "mini": true,
+    "category": "手卷",
+    "sources": [
+      [
+        "相关示例，小狐狸动作",
+        "skills/threejs-nature-motion/assets/cubs.mjs"
+      ]
+    ]
+  },
+  {
+    "id": "miniatures/snow-palace",
+    "slug": "snow-palace",
+    "title": "太和殿大雪",
+    "subtitle": "雪覆重檐",
+    "engine": "Three.js",
+    "lead": "淡墨沿纸纹晕开，太和殿的重檐与三层石台从斜雪里升起。",
+    "story": "手卷上先出现淡淡的屋脊线，接着是积雪压住的重檐、朱柱和三层石台。镜头绕过中轴，背风的瓦坡积着厚雪，朝阳的一侧还露着细细的琉璃金边。",
+    "tips": [
+      [
+        "抬起整座大殿",
+        "殿身和台基成组抬升，按纸面高度裁切，到第 4.6 秒台基刚好落在卷上。"
+      ],
+      [
+        "让雪贴合瓦坡",
+        "用独立几何沿瓦垄铺雪。近处雪片大、过镜快，远处雪片更细，反差更低。"
+      ]
+    ],
+    "skills": [
+      "threejs-living-book",
+      "threejs-scenic-materials",
+      "threejs-scenic-camera"
+    ],
+    "bili": "",
+    "videoLabel": "",
+    "seconds": 15,
+    "fps": 24,
+    "mini": true,
+    "category": "手卷",
+    "sources": [
+      [
+        "相关示例，景物遮挡检查",
+        "skills/threejs-scenic-camera/assets/occlusion.mjs"
+      ]
+    ]
+  },
+  {
+    "id": "miniatures/winter-courtyard",
+    "slug": "winter-courtyard",
+    "title": "老南京 · 大雪腌冬",
+    "subtitle": "檐下腌冬",
+    "engine": "Three.js",
+    "lead": "先看香肠在暖窗前摆动，镜头退开，雪院两旁露出墨竹卷杆。",
+    "story": "香肠挂在格窗前，绳结随着一阵风转动。镜头顺檐口后退，三只陶缸、两级石阶和后院渐渐露出来。直到看清两根卷杆，窗边那串香肠才轻轻摆回去。",
+    "tips": [
+      [
+        "用重量错开摆动",
+        "把绳结固定在木梁上，轻的先起摆，重的晚一点。斜雪与挂绳共用风向。"
+      ],
+      [
+        "拉开院子的纵深",
+        "第 5 至 12 秒盯住门窗之间的位置，沿卷前横移，让陶缸掠过房屋和后院。"
+      ]
+    ],
+    "skills": [
+      "threejs-scenic-materials",
+      "threejs-nature-motion",
+      "threejs-scenic-camera"
+    ],
+    "bili": "",
+    "videoLabel": "",
+    "seconds": 15,
+    "fps": 24,
+    "mini": true,
+    "category": "手卷",
+    "sources": [
+      [
+        "相关示例，定心环绕镜头",
+        "skills/threejs-scenic-camera/assets/arc.mjs"
+      ]
+    ]
+  },
+  {
+    "id": "miniatures/celadon-garden",
+    "slug": "celadon-garden",
+    "title": "青瓷花园",
+    "subtitle": "一滴水入庭",
+    "engine": "Three.js",
+    "lead": "一滴水落在睡莲旁，把青瓷盘里的亭柱倒影推弯了。",
+    "story": "整圈盘沿始终留在画里。水滴落下，亭柱的倒影先弯了一下，圆波推着莲叶起伏，再到石岸旁消失。等绣球花梗静下来，水面又接回完整的亭檐。",
+    "tips": [
+      [
+        "分开瓷釉与水光",
+        "盘壁用旋转曲面保留厚度，瓷釉高光宽而柔，水面反光更窄更亮。"
+      ],
+      [
+        "让循环接得上",
+        "将每段周期设为 12 秒除以整数，渲染到下一轮首帧前就停，避免重复一帧。"
+      ]
+    ],
+    "skills": [
+      "threejs-scenic-materials",
+      "threejs-nature-motion",
+      "scenic-film-review"
+    ],
+    "bili": "",
+    "videoLabel": "",
+    "seconds": 12,
+    "fps": 30,
+    "mini": true,
+    "category": "桌面微景",
+    "sources": [
+      [
+        "相关示例，水面涟漪",
+        "skills/threejs-nature-motion/assets/petal-water.mjs"
+      ]
+    ]
+  },
+  {
+    "id": "miniatures/snow-vinyl",
+    "slug": "snow-vinyl",
+    "title": "松亭听雪",
+    "subtitle": "唱针扫出雪岸",
+    "engine": "Three.js",
+    "lead": "唱针扫过黑胶，雪松和钟亭依次立起，钟槌在转动中敲响三次。",
+    "story": "唱片转过第一圈，针尖走到哪里，哪里的雪岸便跟着露出来。相机留在原处，石桥和松枝随盘面转到眼前。最后一声钟响过，亭灯的倒影还在水中轻颤。",
+    "tips": [
+      [
+        "把角度变成显景进度",
+        "按每件景物相对唱针的极角安排显现顺序。首圈结束时锁定进度，盘景继续自转。"
+      ],
+      [
+        "把敲钟对准声音",
+        "钟槌提前约四分之一秒蓄势，在 4.26、7.74、11.28 秒触钟，撞击后钟身轻摆。"
+      ]
+    ],
+    "skills": [
+      "threejs-scenic-materials",
+      "threejs-nature-motion",
+      "video-music-direction"
+    ],
+    "bili": "",
+    "videoLabel": "",
+    "seconds": 15,
+    "fps": 60,
+    "mini": true,
+    "category": "桌面微景",
+    "sources": [
+      [
+        "相关示例，环绕观察布局",
+        "skills/threejs-scenic-camera/assets/orbit.mjs"
+      ]
+    ]
+  }
+]
