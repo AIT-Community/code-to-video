@@ -9,10 +9,26 @@
 <p align="center">用代码拍短片。点开动图，看镜头背后的提示词和做法。</p>
 
 <p align="center">
-  <a href="#纸上微景"><img src="docs/assets/loops.svg" alt="作品集共 19 张动图"></a>
-  <a href="#潮起云航"><img src="docs/assets/audio.svg" alt="观看 2 段有声 MP4"></a>
-  <a href="#创作-skills"><img src="docs/assets/skills.svg" alt="查看 11 个创作 Skills"></a>
+  <a href="#纸上微景"><img src="docs/assets/loops.svg" alt="作品集共 20 张动图"></a>
+  <a href="#潮起云航"><img src="docs/assets/audio.svg" alt="观看《潮起云航》的 2 段有声 MP4"></a>
+  <a href="#创作-skills"><img src="docs/assets/skills.svg" alt="查看 12 个创作 Skills"></a>
 </p>
+
+## 影子知道的二十四节气
+
+**同一根竹竿，为什么冬至正午的影子比夏至长？** 让 GPT-6.3 用两个技能复刻这部知识讲解动画。小兔在北京的院子里立起一根 1 米高的竹竿，沿着地上的刻度量影子。夏至正午约 0.3 米，冬至正午约 2 米。
+
+<p align="center">
+  <a href="works/solar-terms/prompt.md"><img src="works/solar-terms/spring-catch.gif" width="480" alt="围红围巾的小兔在院子里跳起来，接住一朵花"></a>
+</p>
+
+动图是片中立春接花的 76 帧原画。用 GPT-6.3 打开本仓库，试着把下面这段话发给它。
+
+> 用 `blender-picturebook` 复刻《影子知道的二十四节气》。让小兔两次回到同一座院子，保持竹竿、刻度和机位不变。旁白说到“太阳越高”，就画出阳光从竿顶照向地面。说到“影子就越短”，让红点沿着刻度靠近竹竿。用 `video-music-direction` 安排四季配乐，说到数字时把音乐放轻。导出带中文旁白和字幕的 MP4。
+
+换个问题也能沿用这个方法。想讲“一天里影子怎么变”，就固定日期，让小兔在早晨、正午和傍晚各量一次。
+
+[跟着复刻](works/solar-terms/README.md) · [复制完整提示词](works/solar-terms/prompt.md) · [看原片 10 秒有声节选](https://ait-community.github.io/code-to-video/films/solar-terms/)
 
 ## 纸上微景
 
@@ -180,6 +196,7 @@ node --input-type=module -e "import {shot} from './works/cloud-valley/shot.mjs';
 
 | 任务 | 可复用的 Skills |
 | --- | --- |
+| 知识讲解动画 | [逐帧绘本](skills/blender-picturebook/SKILL.md) · [配乐与卡点](skills/video-music-direction/SKILL.md) |
 | 写实文旅 | [实拍对照与地图入景](skills/photoreal-tourism/SKILL.md) |
 | 场景 | [立体几何](skills/threejs-living-book/SKILL.md) · [树木](skills/threejs-breeze-trees/SKILL.md) · [材质与光影](skills/threejs-scenic-materials/SKILL.md) |
 | 动态 | [镜头运动](skills/threejs-scenic-camera/SKILL.md) · [风雨与海浪](skills/threejs-nature-motion/SKILL.md) · [配乐与卡点](skills/video-music-direction/SKILL.md) |

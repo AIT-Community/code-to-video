@@ -4,10 +4,19 @@
 
 | 作品 | 创作中用到的技能 |
 | --- | --- |
+| [影子知道的二十四节气](../works/solar-terms/README.md) | [Blender 逐帧绘本](blender-picturebook/SKILL.md) · [配乐与卡点](video-music-direction/SKILL.md) |
 | [雪落长春](../works/changchun-winter/prompt.md) | [写实文旅](photoreal-tourism/SKILL.md) · [运镜](threejs-scenic-camera/SKILL.md) · [连续配乐](video-music-direction/SKILL.md) · [音画复核](scenic-film-review/SKILL.md) · [封面设计](wechat-article-cover/SKILL.md) · [多比例重排](wechat-cover-reframe/SKILL.md) |
 | [BOP! 汽水广告](../works/bop-soda/prompt.md) | [配乐与动作对拍](video-music-direction/SKILL.md) · [教学封面](wechat-article-cover/SKILL.md) · [多比例重排](wechat-cover-reframe/SKILL.md) |
 | [风经过的夏天](../works/summer-wind/prompt.md) | [几何](threejs-living-book/SKILL.md) · [运镜](threejs-scenic-camera/SKILL.md) · [配乐](video-music-direction/SKILL.md) · [音画复核](scenic-film-review/SKILL.md) · [教程动效](motion-language-studio/SKILL.md) |
 | [云海上的山城](../works/cloud-valley/prompt.md) | [几何](threejs-living-book/SKILL.md) · [树木](threejs-breeze-trees/SKILL.md) · [运镜](threejs-scenic-camera/SKILL.md) · [配乐](video-music-direction/SKILL.md) |
+
+### 让 GPT-6.3 用技能复刻知识讲解类代码动画
+
+打开[《影子知道的二十四节气》复刻指南](../works/solar-terms/README.md)，把[完整提示词](../works/solar-terms/prompt.md)交给 GPT-6.3。也可以先试两个镜头。
+
+> 为什么冬至正午的影子比夏至长？用 `blender-picturebook` 在北京的院子里竖一根 1 米高的竹竿。两次测量用同一个机位和同一把地尺。旁白讲夏至正午时，让小兔在约 0.3 米处做记号。讲到冬至正午，让影子伸到约 2 米处。用 `video-music-direction` 为两次测量安排同一个短乐句，读数时放轻音乐。
+
+再试试“一天中什么时候影子最短”。保留竹竿和地尺，改成同一天早晨、正午、傍晚三个镜头，按新的太阳高度重算影长。
 
 ### 试一次地图入景
 

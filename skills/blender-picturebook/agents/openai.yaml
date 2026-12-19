@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender 逐帧绘本"
+  short_description: "用可观察的动作讲知识，复刻节气动画，生成工程和视频"
+  default_prompt: "请用 $blender-picturebook 复刻二十四节气动画，让孩子看懂太阳与影长的关系，配好中文旁白、字幕和授权音乐，交付成片与可编辑工程。"

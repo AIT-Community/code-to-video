@@ -1,0 +1,278 @@
+[
+  {
+    "file": "labels/00_0000.png",
+    "start": 0,
+    "end": 90,
+    "label": "pole"
+  },
+  {
+    "file": "labels/00_0090.png",
+    "start": 90,
+    "end": 118,
+    "label": "pole"
+  },
+  {
+    "file": "labels/00_0118.png",
+    "start": 118,
+    "end": 168,
+    "label": "pole"
+  },
+  {
+    "file": "labels/00_0168.png",
+    "start": 168,
+    "end": 198,
+    "label": "pole"
+  },
+  {
+    "file": "labels/00_0198.png",
+    "start": 198,
+    "end": 224,
+    "label": "pole"
+  },
+  {
+    "file": "labels/01_0224.png",
+    "start": 224,
+    "end": 290,
+    "label": "wonder"
+  },
+  {
+    "file": "labels/02_0290.png",
+    "start": 290,
+    "end": 446,
+    "label": "angle"
+  },
+  {
+    "file": "labels/03_0446.png",
+    "start": 446,
+    "end": 554,
+    "label": "wheel"
+  },
+  {
+    "file": "labels/03_0554.png",
+    "start": 554,
+    "end": 629,
+    "label": "wheel"
+  },
+  {
+    "file": "labels/03_0629.png",
+    "start": 629,
+    "end": 680,
+    "label": "wheel"
+  },
+  {
+    "file": "labels/04_0680.png",
+    "start": 680,
+    "end": 721,
+    "label": "立春"
+  },
+  {
+    "file": "labels/04_0721.png",
+    "start": 721,
+    "end": 756,
+    "label": "雨水"
+  },
+  {
+    "file": "labels/05_0756.png",
+    "start": 756,
+    "end": 854,
+    "label": "惊蛰"
+  },
+  {
+    "file": "labels/06_0854.png",
+    "start": 854,
+    "end": 928,
+    "label": "春分"
+  },
+  {
+    "file": "labels/07_0928.png",
+    "start": 928,
+    "end": 960,
+    "label": "清明"
+  },
+  {
+    "file": "labels/07_0960.png",
+    "start": 960,
+    "end": 1012,
+    "label": "谷雨"
+  },
+  {
+    "file": "labels/motion-08_1012.png",
+    "start": 1012,
+    "end": 1106,
+    "label": "立夏"
+  },
+  {
+    "file": "labels/motion-08_1106.png",
+    "start": 1106,
+    "end": 1174,
+    "label": "小满"
+  },
+  {
+    "file": "labels/09_1174.png",
+    "start": 1174,
+    "end": 1262,
+    "label": "芒种"
+  },
+  {
+    "file": "labels/10_1262.png",
+    "start": 1262,
+    "end": 1342,
+    "label": "夏至"
+  },
+  {
+    "file": "labels/10_1342.png",
+    "start": 1342,
+    "end": 1372,
+    "label": "夏至"
+  },
+  {
+    "file": "labels/11_1372.png",
+    "start": 1372,
+    "end": 1418,
+    "label": "夏至"
+  },
+  {
+    "file": "labels/11_1418.png",
+    "start": 1418,
+    "end": 1441,
+    "label": "小暑"
+  },
+  {
+    "file": "labels/11_1441.png",
+    "start": 1441,
+    "end": 1490,
+    "label": "大暑"
+  },
+  {
+    "file": "labels/12_1490.png",
+    "start": 1490,
+    "end": 1564,
+    "label": "立秋"
+  },
+  {
+    "file": "labels/12_1564.png",
+    "start": 1564,
+    "end": 1620,
+    "label": "处暑"
+  },
+  {
+    "file": "labels/13_1620.png",
+    "start": 1620,
+    "end": 1696,
+    "label": "白露"
+  },
+  {
+    "file": "labels/14_1696.png",
+    "start": 1696,
+    "end": 1770,
+    "label": "秋分"
+  },
+  {
+    "file": "labels/15_1770.png",
+    "start": 1770,
+    "end": 1797,
+    "label": "寒露"
+  },
+  {
+    "file": "labels/15_1797.png",
+    "start": 1797,
+    "end": 1882,
+    "label": "霜降"
+  },
+  {
+    "file": "labels/16_1882.png",
+    "start": 1882,
+    "end": 1918,
+    "label": "立冬"
+  },
+  {
+    "file": "labels/16_1918.png",
+    "start": 1918,
+    "end": 1936,
+    "label": "小雪"
+  },
+  {
+    "file": "labels/16_1936.png",
+    "start": 1936,
+    "end": 1964,
+    "label": "大雪"
+  },
+  {
+    "file": "labels/17_1964.png",
+    "start": 1964,
+    "end": 2044,
+    "label": "大雪"
+  },
+  {
+    "file": "labels/18_2044.png",
+    "start": 2044,
+    "end": 2106,
+    "label": "almanac"
+  },
+  {
+    "file": "labels/18_2106.png",
+    "start": 2106,
+    "end": 2176,
+    "label": "almanac"
+  },
+  {
+    "file": "labels/19_2176.png",
+    "start": 2176,
+    "end": 2243,
+    "label": "冬至"
+  },
+  {
+    "file": "labels/19_2243.png",
+    "start": 2243,
+    "end": 2276,
+    "label": "冬至"
+  },
+  {
+    "file": "labels/motion-20_2276.png",
+    "start": 2276,
+    "end": 2289,
+    "label": "冬至"
+  },
+  {
+    "file": "labels/motion-20_2289.png",
+    "start": 2289,
+    "end": 2308,
+    "label": "小寒"
+  },
+  {
+    "file": "labels/motion-20_2308.png",
+    "start": 2308,
+    "end": 2334,
+    "label": "大寒"
+  },
+  {
+    "file": "labels/motion-20_2334.png",
+    "start": 2334,
+    "end": 2364,
+    "label": "立春"
+  },
+  {
+    "file": "labels/21_2364.png",
+    "start": 2364,
+    "end": 2457,
+    "label": "lamp"
+  },
+  {
+    "file": "labels/21_2457.png",
+    "start": 2457,
+    "end": 2492,
+    "label": "lamp"
+  },
+  {
+    "file": "labels/22_2492.png",
+    "start": 2492,
+    "end": 2566,
+    "label": "outro"
+  },
+  {
+    "file": "labels/22_2566.png",
+    "start": 2566,
+    "end": 2598,
+    "label": "outro"
+  }
+]

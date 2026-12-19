@@ -18,11 +18,11 @@ SKILLS = {
     'threejs-scenic-materials': '材质与光影', 'threejs-nature-motion': '风雨与海浪',
     'video-music-direction': '配乐与卡点', 'scenic-film-review': '音画复核',
     'motion-language-studio': '教程动效', 'wechat-article-cover': '封面设计',
-    'wechat-cover-reframe': '多比例构图'
+    'wechat-cover-reframe': '多比例构图', 'blender-picturebook': 'Blender 逐帧绘本'
 }
 GROUPS = [
     ('场景与材质', '从一张实拍照片出发，把光线、树木和建筑放回同一片空间。', [0, 2, 3, 4]),
-    ('运镜与动画', '让列车超过镜头，让缆车停在画面里，让船身跟着浪走。', [1, 5]),
+    ('运镜与动画', '让列车超过镜头，让船身跟着浪走，让小兔在院子里量影子。', [1, 5, 11]),
     ('配乐与剪辑', '把节拍换成帧号，安排乐器进场，再对照转场听一遍。', [6, 7, 8]),
     ('封面与排版', '为同一支片子挑选主画面，在横屏和竖屏里重新构图。', [9, 10])
 ]

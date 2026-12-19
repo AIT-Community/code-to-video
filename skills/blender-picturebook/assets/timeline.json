@@ -1,0 +1,346 @@
+[
+  {
+    "name": "pole",
+    "start": 0,
+    "end": 224,
+    "scene": "intro",
+    "cues": [
+      {
+        "start": 14,
+        "end": 86,
+        "text": "在北京的院子里，立一根一米高的竹竿。"
+      },
+      {
+        "start": 94,
+        "end": 170,
+        "text": "同样是正午，有时影子才三十厘米，"
+      },
+      {
+        "start": 172,
+        "end": 216,
+        "text": "有时却能伸到两米远。"
+      }
+    ]
+  },
+  {
+    "name": "wonder",
+    "start": 224,
+    "end": 290,
+    "scene": "intro",
+    "cues": [
+      {
+        "start": 2,
+        "end": 58,
+        "text": "影子怎么知道，季节变了？"
+      }
+    ]
+  },
+  {
+    "name": "angle",
+    "start": 290,
+    "end": 446,
+    "scene": "orbit",
+    "cues": [
+      {
+        "start": 6,
+        "end": 88,
+        "text": "因为一年里，正午的太阳有时高，有时低。"
+      },
+      {
+        "start": 96,
+        "end": 148,
+        "text": "太阳越高，影子就越短。"
+      }
+    ]
+  },
+  {
+    "name": "wheel",
+    "start": 446,
+    "end": 680,
+    "scene": "orbit",
+    "cues": [
+      {
+        "start": 2,
+        "end": 100,
+        "text": "从地球上看，太阳一年走过的那一圈，叫黄道。"
+      },
+      {
+        "start": 108,
+        "end": 160,
+        "text": "把这一圈分成二十四等份，"
+      },
+      {
+        "start": 162,
+        "end": 226,
+        "text": "太阳每走十五度，就到了一个新节气。"
+      }
+    ]
+  },
+  {
+    "name": "blossom",
+    "start": 680,
+    "end": 756,
+    "scene": "spring",
+    "cues": [
+      {
+        "start": 6,
+        "end": 68,
+        "text": "从立春数起，接着是雨水。"
+      }
+    ]
+  },
+  {
+    "name": "bug",
+    "start": 756,
+    "end": 854,
+    "scene": "spring",
+    "cues": [
+      {
+        "start": 2,
+        "end": 90,
+        "text": "到了惊蛰，泥土暖了，小虫也出来了。"
+      }
+    ]
+  },
+  {
+    "name": "equal",
+    "start": 854,
+    "end": 928,
+    "scene": "spring",
+    "cues": [
+      {
+        "start": 2,
+        "end": 66,
+        "text": "春分，白天和黑夜差不多长。"
+      }
+    ]
+  },
+  {
+    "name": "rain",
+    "start": 928,
+    "end": 1012,
+    "scene": "spring",
+    "cues": [
+      {
+        "start": 2,
+        "end": 76,
+        "text": "清明过后是谷雨，春雨滋润着新苗。"
+      }
+    ]
+  },
+  {
+    "name": "wheat",
+    "start": 1012,
+    "end": 1174,
+    "scene": "summer",
+    "cues": [
+      {
+        "start": 6,
+        "end": 72,
+        "text": "立夏过后，田里的麦子有了变化。"
+      },
+      {
+        "start": 80,
+        "end": 154,
+        "text": "你瞧，小满，麦粒渐渐鼓了起来。"
+      }
+    ]
+  },
+  {
+    "name": "rice",
+    "start": 1174,
+    "end": 1262,
+    "scene": "summer",
+    "cues": [
+      {
+        "start": 2,
+        "end": 80,
+        "text": "芒种，忙着收麦，也忙着插秧。"
+      }
+    ]
+  },
+  {
+    "name": "short",
+    "start": 1262,
+    "end": 1372,
+    "scene": "summer",
+    "cues": [
+      {
+        "start": 2,
+        "end": 102,
+        "text": "到了夏至，北京的白天最长，正午的影子最短。"
+      }
+    ]
+  },
+  {
+    "name": "heat",
+    "start": 1372,
+    "end": 1490,
+    "scene": "summer",
+    "cues": [
+      {
+        "start": 2,
+        "end": 110,
+        "text": "可热气还在积攒，小暑、大暑，才接着登场。"
+      }
+    ]
+  },
+  {
+    "name": "maple",
+    "start": 1490,
+    "end": 1620,
+    "scene": "autumn",
+    "cues": [
+      {
+        "start": 6,
+        "end": 54,
+        "text": "立秋了，暑气还没走。"
+      },
+      {
+        "start": 62,
+        "end": 122,
+        "text": "等到处暑，炎热才渐渐退去。"
+      }
+    ]
+  },
+  {
+    "name": "dewdrop",
+    "start": 1620,
+    "end": 1696,
+    "scene": "autumn",
+    "cues": [
+      {
+        "start": 2,
+        "end": 68,
+        "text": "白露清早，草尖上挂着小水珠。"
+      }
+    ]
+  },
+  {
+    "name": "equal2",
+    "start": 1696,
+    "end": 1770,
+    "scene": "autumn",
+    "cues": [
+      {
+        "start": 2,
+        "end": 66,
+        "text": "秋分，昼夜又差不多一样长了。"
+      }
+    ]
+  },
+  {
+    "name": "frost",
+    "start": 1770,
+    "end": 1882,
+    "scene": "autumn",
+    "cues": [
+      {
+        "start": 2,
+        "end": 104,
+        "text": "寒露过后是霜降，天冷了，草叶上也会结霜。"
+      }
+    ]
+  },
+  {
+    "name": "snow",
+    "start": 1882,
+    "end": 1964,
+    "scene": "winter",
+    "cues": [
+      {
+        "start": 6,
+        "end": 74,
+        "text": "立冬以后，就是小雪、大雪。"
+      }
+    ]
+  },
+  {
+    "name": "clear",
+    "start": 1964,
+    "end": 2044,
+    "scene": "winter",
+    "cues": [
+      {
+        "start": 2,
+        "end": 72,
+        "text": "可到了大雪，你家门口也未必下雪。"
+      }
+    ]
+  },
+  {
+    "name": "almanac",
+    "start": 2044,
+    "end": 2176,
+    "scene": "winter",
+    "cues": [
+      {
+        "start": 2,
+        "end": 54,
+        "text": "节气告诉你一年走到了哪儿。"
+      },
+      {
+        "start": 62,
+        "end": 124,
+        "text": "当天的天气，还得看当地的预报。"
+      }
+    ]
+  },
+  {
+    "name": "long",
+    "start": 2176,
+    "end": 2276,
+    "scene": "winter",
+    "cues": [
+      {
+        "start": 2,
+        "end": 92,
+        "text": "冬至这天，北京的正午，竹竿的影子最长。"
+      }
+    ]
+  },
+  {
+    "name": "bud",
+    "start": 2276,
+    "end": 2364,
+    "scene": "winter",
+    "cues": [
+      {
+        "start": 2,
+        "end": 80,
+        "text": "再过小寒、大寒，就又是立春了。"
+      }
+    ]
+  },
+  {
+    "name": "lamp",
+    "start": 2364,
+    "end": 2492,
+    "scene": "return",
+    "cues": [
+      {
+        "start": 6,
+        "end": 86,
+        "text": "下次经过一根路灯杆，记一记正午的影子。"
+      },
+      {
+        "start": 94,
+        "end": 126,
+        "text": "隔半个月再来看看，"
+      }
+    ]
+  },
+  {
+    "name": "outro",
+    "start": 2492,
+    "end": 2598,
+    "scene": "return",
+    "cues": [
+      {
+        "start": 2,
+        "end": 70,
+        "text": "你能从影子里，读出季节的脚步吗？"
+      }
+    ]
+  }
+]

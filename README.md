@@ -9,10 +9,26 @@
 <p align="center">Short films made with code. Select a GIF to see the prompt behind the shot.</p>
 
 <p align="center">
-  <a href="#miniatures"><img src="docs/assets/loops.svg" alt="19 GIF previews across the collection"></a>
-  <a href="#sky-voyage"><img src="docs/assets/audio.svg" alt="Watch 2 MP4 clips with sound"></a>
-  <a href="#creative-skills"><img src="docs/assets/skills.svg" alt="Explore 11 creative Skills"></a>
+  <a href="#miniatures"><img src="docs/assets/loops.svg" alt="20 GIF previews across the collection"></a>
+  <a href="#sky-voyage"><img src="docs/assets/audio.svg" alt="Watch 2 Sky Voyage clips with sound"></a>
+  <a href="#creative-skills"><img src="docs/assets/skills.svg" alt="Explore 12 creative Skills"></a>
 </p>
+
+## The Shadow and the 24 Solar Terms
+
+**Why does the same pole cast a longer shadow at noon in winter?** Use GPT-6.3 and two Skills to recreate this animated explainer. In a Beijing courtyard, a rabbit measures the shadow of a one-metre bamboo pole at solar noon. It stretches about 0.3 metres at the summer solstice and about 2 metres at the winter solstice.
+
+<p align="center">
+  <a href="works/solar-terms/prompt.md"><img src="works/solar-terms/spring-catch.gif" width="480" alt="A rabbit in a red scarf leaps to catch a blossom in a courtyard"></a>
+</p>
+
+The loop shows all 76 frames of the spring blossom scene at normal speed. Open this repository in a GPT-6.3 workspace and try this prompt.
+
+> Use `blender-picturebook` to recreate *The Shadow and the 24 Solar Terms*. Return to the same courtyard for both measurements. Keep the pole, ground markings and camera in place. As the narrator says “the higher the sun,” draw a ray through the tip of the pole. On “the shorter the shadow,” move a red dot along the scale toward the pole. Use `video-music-direction` to score the four seasons and lower the music during the measurements. Export an MP4 with Mandarin narration and Chinese subtitles.
+
+To explain how shadows change over a single day, keep the date fixed and have the rabbit measure the same pole in the morning, at solar noon and in the late afternoon.
+
+[Recreation guide in Chinese](works/solar-terms/README.md) · [Copy the full prompt](works/solar-terms/prompt.md) · [Watch 10 seconds of the original film](https://ait-community.github.io/code-to-video/films/solar-terms/)
 
 ## Miniatures
 
@@ -180,6 +196,7 @@ Start with the [full Skills index](skills/README.md) or jump to a task below. Th
 
 | Task | Skills |
 | --- | --- |
+| Make an animated explainer | [Animate the story](skills/blender-picturebook/SKILL.md) · [Score the film](skills/video-music-direction/SKILL.md) |
 | Recreate a real place | [Photo matching and map transitions](skills/photoreal-tourism/SKILL.md) |
 | Build a scene | [Geometry](skills/threejs-living-book/SKILL.md) · [Trees](skills/threejs-breeze-trees/SKILL.md) · [Materials](skills/threejs-scenic-materials/SKILL.md) |
 | Direct the motion | [Camera paths](skills/threejs-scenic-camera/SKILL.md) · [Wind & waves](skills/threejs-nature-motion/SKILL.md) · [Music & timing](skills/video-music-direction/SKILL.md) |
