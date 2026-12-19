@@ -32,6 +32,20 @@ python scripts/recreate.py --shot all --labels --out film
 
 输出同名 `.blend`、`.srt`、`.mp4` 和 `frames/`。只建工程使用 `--project-only`，保留工程和字幕。只跳过编码用 `--frames-only`。后两种模式都无需 FFmpeg。默认 MP4 为无声、无字画面。用 `--labels` 加节气图解，`--font` 指向有授权的本地中文字体烧录字幕，`--audio` 传入与所选镜头从首帧对齐的 WAV。过短补静音，过长截到片尾。移动工程要带上生成的 `labels/` 并确保字体可用。
 
+## 让整部节气片带上旁白和配乐
+
+拿到讲稿后由助手完成后续操作。Windows 桌面已装中文 SAPI 语音时，可用下面的离线方案给随附讲稿配音。它按 32 句的原时码生成 108.25 秒纯旁白。音色与示例片的在线配音不同。用自有配音时从第二行开始，确保首帧对齐、片长一致。按选曲技能核实许可，把取得的对应录音放到本地，以实际路径替换 `local-approved.mp3`。换音乐时一并换入点、署名和来源。
+
+```powershell
+python scripts/narrate.py --out narrator.wav
+python ../video-music-direction/scripts/mix_track.py --voice narrator.wav --music "local-approved.mp3" --start 62 --out mix.wav --credit "Autumn Acoustic Guitar - YuraSoop" --source "https://pixabay.com/music/folk-autumn-acoustic-guitar-593902/" --license-url "https://pixabay.com/service/license-summary/"
+python scripts/recreate.py --shot all --labels --font "C:\Windows\Fonts\msyh.ttc" --audio mix.wav --out film
+```
+
+## 换成数学题，演示圆滚一周
+
+运行 `python scripts/roll.py --out roll_demo --radius 1`，生成 8 秒无声演示 `roll.mp4` 和工程 `roll.blend`。轮缘的红点从地面出发，圆心向前走的距离等于半径乘以转角（弧度）。红点再次落地时，地面铺开的线长为 2πr。试把半径改为 2，另存到新目录。画面会自动调整取景，计算出的距离变为原来的两倍。只需要工程时追加 `--project-only`。
+
 ## 让手接住道具
 
 - 先在 `05 | blossom` 看局部第 22、33、43 帧，分别看压低、接触、落地缓冲。整片 `Edit` 中这三个位置为第 702、713、723 帧。单镜 `Edit` 从 1 开始。

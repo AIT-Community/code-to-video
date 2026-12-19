@@ -15,6 +15,16 @@ description: 代码动画默认先从指定音乐网站选曲试听。为已有�
 4. 旁白、配乐、音效分轨，对齐出字、动作和转场，旁白入场时压低音乐。从片头铺到片尾，原速复听全片，检查循环接缝、意外断音、突响和末句收束。
 5. 本地留存曲名、作者、单曲页、许可链接、日期和凭证，注明使用时段、剪辑改动及署名位置，附可复制的署名文案。公开代码只附选曲出处、署名、混音参数和本地音源接入方式，不打包独立曲目、试听切片或私人凭证。
 
+### 把已选音乐混入旁白
+
+需要快速配好单段纯旁白时，用 Python 3.10+、FFmpeg 和 ffprobe 运行 `scripts/mix_track.py`。下面使用《影子知道的二十四节气》的音乐入点举例。先按上述步骤核对使用范围、取得音源并完成选曲。替换曲目时一起更新路径、入点、署名和两个网址。
+
+```powershell
+python scripts/mix_track.py --voice narrator.wav --music "local-approved.mp3" --start 62 --out mix.wav --credit "Autumn Acoustic Guitar - YuraSoop" --source "https://pixabay.com/music/folk-autumn-acoustic-guitar-593902/" --license-url "https://pixabay.com/service/license-summary/"
+```
+
+脚本按人声压低配乐，淡入淡出，输出与旁白等长的 48 kHz 双声道 WAV 和同名 `.music.json` 来源记录。所选片段须覆盖全段，音乐过短时换入点或重新选曲。记录由参数生成，授权仍要查原站。先试听，再按需用 `--level -25` 等参数降低压混前的配乐响度，指定新的输出路径。
+
 ## 按画面安排乐句和返修
 
 1. 有参考片时，分别看参考和目标。参考提取重拍、旋律疏密、音区、远近和乐器交接；为目标标出观众**第一眼看懂变化**的时刻、应听清的原声和片尾余量。连续运镜也有情绪转折。自动检测到的亮度突变要回看画面。
