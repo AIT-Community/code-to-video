@@ -1,5 +1,6 @@
 """用 Python 3.10+ 在仓库根目录执行 python docs/site/build.py。仅用标准库。"""
 from pathlib import Path
+from hashlib import sha256
 from html import escape
 from urllib.parse import quote
 import json
@@ -239,17 +240,19 @@ def craft():
     </section>"""
 
 def community(root):
-    qr = root + safe('docs/assets/wechat-group.png')
+    path = safe('docs/assets/wechat-group.png')
+    version = sha256((ROOT/path).read_bytes()).hexdigest()[:12]
+    qr = f'{root}{path}?v={version}'
     return f"""<section id="community" class="club" aria-labelledby="club-title">
     <div class="wrap club-inner">
       <div>
         <h2 id="club-title">微信交流群</h2>
         <p>小雨AI验货局 &amp; AIT社区 1 群</p>
         <p class="muted">带上你正在做的镜头，一起聊运镜、配乐和实现它的代码。</p>
-        <p class="deadline" data-until="2026-12-22T00:00:00+08:00">请在 2026 年 12 月 22 日前用微信扫码，或保存原图后在微信中识别。</p>
+        <p class="deadline" data-until="2026-12-29T00:00:00+08:00">请在 2026 年 12 月 29 日前用微信扫码，或保存原图后在微信中识别。</p>
         <a class="btn outline" href="{qr}" download="wechat-group.png">保存二维码</a>
       </div>
-      <a class="qr" href="{qr}" aria-label="查看入群二维码原图"><img src="{qr}" width="360" height="566" loading="lazy" alt="小雨AI验货局与 AIT社区 1 群微信二维码"></a>
+      <a class="qr" href="{qr}" aria-label="查看入群二维码原图"><img src="{qr}" width="444" height="462" loading="lazy" alt="小雨AI验货局与 AIT社区 1 群微信二维码"></a>
     </div>
   </section>"""
 

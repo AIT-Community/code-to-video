@@ -208,7 +208,7 @@ node --input-type=module -e "import {shot} from './works/cloud-valley/shot.mjs';
 <p align="center">
   用微信扫码加入「小雨AI验货局 &amp; AIT社区 1 群」，交流代码视频创作。<br><br>
   <a href="docs/assets/wechat-group.png"><img src="docs/assets/wechat-group.png" width="300" alt="小雨AI验货局 &amp; AIT社区 1 群的微信入群二维码"></a><br>
-  <sub>请在 2026 年 12 月 22 日前扫码。点击图片可查看原图。</sub>
+  <sub>请在 2026 年 12 月 29 日前扫码。点击图片可查看原图。</sub>
 </p>
 
 ## 素材来源
