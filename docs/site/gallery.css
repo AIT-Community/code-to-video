@@ -224,6 +224,20 @@ nav a[aria-current]::after {content:"";position:absolute;bottom:calc(50% - 22px)
 .footline img {width:26px;height:26px}
 .footline .links {font:var(--body-6);color:var(--muted)}
 .footline .links a,.out {white-space:nowrap}
+[data-stats-settings] {white-space:nowrap;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--strong-rule)}
+[data-stats-settings]:hover {color:var(--accent)}
+/* Keep the choice in the normal flow, above the hero or alongside the footer. */
+.home [data-gallery-consent]:not([hidden]) + .topbar {top:auto}
+[data-gallery-consent] {background:var(--surface);border-block:1px solid var(--rule)}
+[data-gallery-consent] .wrap {display:flex;align-items:center;justify-content:space-between;gap:12px 32px;padding-block:16px}
+[data-gallery-consent] p {font:var(--body-6);line-height:1.65;color:var(--light);max-width:66em}
+[data-gallery-consent] strong {color:var(--accent);margin-right:12px;white-space:nowrap}
+[data-gallery-consent] .choices {display:flex;flex:none;gap:12px}
+[data-gallery-consent] .btn {min-height:44px;min-width:96px;padding:0 12px;font:var(--body-2)}
+@media(max-width:760px) {
+  [data-gallery-consent] .wrap {flex-direction:column;align-items:stretch}
+  [data-gallery-consent] .btn {flex:1;min-width:0}
+}
 html:has(dialog[open]) {overflow-y:hidden}
 dialog {background:var(--surface);color:var(--ink);width:min(92%,1000px);border:1px solid var(--rule);border-radius:var(--radius);padding:0;max-height:92dvh}
 dialog::backdrop {background:var(--shade)}

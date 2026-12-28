@@ -137,24 +137,153 @@ function collection() {
   }
 }
 
-function detail() {
+// Only the official gallery can opt in. A fork or a local preview stays offline.
+function galleryStats() {
+  const off = () => false
+  if (location.origin !== 'https://ait-community.github.io') return off
+  const path = location.pathname.replace(/index\.html$/, '')
+  const film = /^\/code-to-video\/films\/([a-z0-9-]+)\/$/.exec(path)?.[1]
+  if (path !== '/code-to-video/' && !(film && $('[data-copy]'))) return off
+  if ($('link[rel="canonical"]')?.href !== location.origin + path) return off
+
+  const links = $('footer .links')
+  const settings = document.createElement('button')
+  settings.dataset.statsSettings = ''
+  links.append(settings)
+  const blocked = () => navigator.globalPrivacyControl === true ||
+    [navigator.doNotTrack, navigator.msDoNotTrack, window.doNotTrack].some(x => x === '1' || x === 'yes')
+  function unavailable(message) {
+    settings.replaceWith(document.createTextNode('访问统计已关闭（' + message + '）'))
+    return off
+  }
+  if (blocked()) return unavailable('浏览器隐私设置')
+
+  // Keep QA and its choice in this tab. Never change a reader's preference in QA.
+  const key = 'code-to-video:stats:v1'
+  const qaKey = 'code-to-video:qa'
+  let group, storage, choice
+  try {
+    if (new URLSearchParams(location.search).get('gallery_qa') === '1') sessionStorage.setItem(qaKey, '1')
+    group = sessionStorage.getItem(qaKey) === '1' ? 'qa' : 'reader'
+    storage = group === 'qa' ? sessionStorage : localStorage
+    choice = storage.getItem(key)
+  } catch { return unavailable('无法保存偏好') }
+
+  const notice = document.createElement('aside')
+  notice.id = 'gallery-consent'
+  notice.dataset.galleryConsent = ''
+  notice.setAttribute('aria-label', '访问统计设置')
+  notice.innerHTML = `
+    <div class="wrap">
+      <p><strong>作品访问统计</strong>允许后，观测云会接收作品页访问、复制提示词的点击和结果、B 站跳转，以及浏览器和网络信息。不会读取剪贴板。可随时在页脚撤回。</p>
+      <div class="choices">
+        <button class="btn outline" data-stats-allow>允许</button>
+        <button class="btn outline" data-stats-deny>拒绝</button>
+      </div>
+    </div>`
+  const allow = $('[data-stats-allow]', notice)
+  const deny = $('[data-stats-deny]', notice)
+  $('header.topbar').before(notice)
+  settings.setAttribute('aria-controls', notice.id)
+  function display(open) {
+    notice.hidden = !open
+    settings.setAttribute('aria-expanded', String(open))
+    settings.textContent = choice === 'yes' ? '访问统计 · 已开启' : '访问统计设置'
+    deny.textContent = choice === 'yes' ? '撤回同意' : '拒绝'
+  }
+  settings.addEventListener('click', () => {
+    $('footer').before(notice)
+    display(true)
+    allow.focus()
+  })
+
+  let enabled = false, report
+  const pending = []
+  function track(action) {
+    if (!enabled) return false
+    try {
+      if (blocked() || storage.getItem(key) !== 'yes') return false
+      if (report) report(action, film)
+      else if (pending.length < 32) pending.push(action)
+      return true
+    } catch { return false }
+  }
+  function activate() {
+    if (enabled || !film || choice !== 'yes' || blocked()) return
+    enabled = true
+    track('gallery_view')
+    import('./gallery-rum.js').then(({ createReporter }) => {
+      if (!enabled || blocked() || storage.getItem(key) !== 'yes') return
+      report = createReporter(group)
+      pending.splice(0).forEach(track)
+    }).catch(() => { enabled = false; pending.length = 0 })
+  }
+  function update(next) {
+    const revoked = choice === 'yes' && next !== 'yes'
+    choice = next
+    display(choice !== 'yes' && choice !== 'no')
+    if (choice === 'yes') activate()
+    else if (revoked) {
+      enabled = false
+      pending.length = 0
+      location.reload() // Unload the SDK as well, with the decision already saved.
+    }
+  }
+  function save(value) {
+    try {
+      storage.setItem(key, value)
+      if (storage.getItem(key) !== value) throw new Error()
+    } catch {
+      // Removing the old permission can still work when the storage quota is full.
+      if (value === 'no' && choice === 'yes') {
+        try { storage.removeItem(key) } catch {}
+        update('no')
+      }
+      notice.remove()
+      unavailable('无法保存偏好')
+      enabled = false
+      return
+    }
+    const inFooter = notice.nextElementSibling === $('footer')
+    update(value)
+    if (inFooter) settings.focus()
+  }
+  allow.addEventListener('click', () => save('yes'))
+  deny.addEventListener('click', () => save('no'))
+  function refresh() {
+    try { update(blocked() ? 'no' : storage.getItem(key)) }
+    catch { update('no') }
+  }
+  window.addEventListener('storage', e => {
+    if (e.storageArea === storage && (!e.key || e.key === key)) refresh()
+  })
+  window.addEventListener('pageshow', e => { if (e.persisted) refresh() })
+  update(choice)
+  return track
+}
+
+function detail(track) {
   const btn = $('[data-copy]')
   const pre = $('#prompt pre')
+  const fullFilm = $('.work .actions a[href^="https://www.bilibili.com/video/"]')
+  fullFilm?.addEventListener('click', () => track('bilibili_open'))
+  fullFilm?.addEventListener('auxclick', e => { if (e.button === 1) track('bilibili_open') })
   let reset
   btn.addEventListener('click', async () => {
-    let message
+    const attempted = track('prompt_copy_click')
+    let copied = false
     try {
       await navigator.clipboard.writeText(pre.textContent)
-      message = '已复制'
+      copied = true
     } catch {
       const range = document.createRange()
       range.selectNodeContents(pre)
       const select = window.getSelection()
       select.removeAllRanges()
       select.addRange(range)
-      message = '已选中，请复制'
     }
-    $('span',btn).textContent = message
+    $('span',btn).textContent = copied ? '已复制' : '已选中，请复制'
+    if (attempted) track(copied ? 'prompt_copy_success' : 'prompt_copy_fallback')
     clearTimeout(reset)
     reset = setTimeout(() => { $('span',btn).textContent = '复制提示词' }, 2500)
   })
@@ -207,4 +336,6 @@ if ($('.cinema')) {
     $('.qr').hidden = true
   }
 }
-if ($('[data-copy]')) detail()
+let trackGallery = () => false
+try { trackGallery = galleryStats() } catch { /* Statistics must never block the gallery. */ }
+if ($('[data-copy]')) detail(trackGallery)
