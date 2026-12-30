@@ -24,9 +24,9 @@ python -m http.server 8000 --bind 127.0.0.1
 
 打开 [本地展厅](http://127.0.0.1:8000/)。检查命令会核对作品目录、技能、资源、代码行号和页面内容。提交时将生成的 `index.html`、`404.html`、`films/<slug>/index.html` 与清单和资源一并提交。修改已展示的提示词后也要重新生成。
 
-## 更新微信群
+## 微信联系方式
 
-站点和中英文 README 共用 [群二维码](../assets/wechat-group.png)。换图时，在 `build.py` 的 `community()` 中同步修改 `data-until` 和提示文字，核对两版 README 的说明，再生成页面。到期后网页隐藏旧码，引导读者查看仓库的入群信息。
+首页的 [微信交流群](https://ait-community.github.io/code-to-video/#community) 使用固定微信号。需要修改时，更新 `build.py` 中的 `WECHAT_ID` 和仓库根目录下的中英文 README，再重新生成页面。
 
 ## 展厅访问统计
 

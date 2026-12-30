@@ -205,11 +205,11 @@ Start with the [full Skills index](skills/README.md) or jump to a task below. Th
 
 ## WeChat group
 
-<p align="center">
-  Join AIT Community on WeChat to share how you make videos with code.<br><br>
-  <a href="docs/assets/wechat-group.png"><img src="docs/assets/wechat-group.png" width="300" alt="WeChat QR code for 小雨AI验货局 &amp; AIT社区 1 群"></a><br>
-  <sub>Scan before December 29, 2026. Click the image for the full-size QR code.</sub>
-</p>
+To join the AIT Community group, search for my WeChat ID below and add me as a contact.
+
+```text
+StudiousXiaoYu
+```
 
 ## Credits
 

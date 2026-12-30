@@ -262,31 +262,37 @@ function galleryStats() {
   return track
 }
 
+function setupCopy(btn, source, track) {
+  const label = $('span', btn)
+  const initial = label.textContent
+  let reset
+  btn.addEventListener('click', async () => {
+    const attempted = track?.('prompt_copy_click')
+    let copied = false
+    try {
+      await navigator.clipboard.writeText(source.textContent)
+      copied = true
+    } catch {
+      const range = document.createRange()
+      range.selectNodeContents(source)
+      const select = window.getSelection()
+      select.removeAllRanges()
+      select.addRange(range)
+    }
+    label.textContent = copied ? '已复制' : '已选中，请复制'
+    if (attempted) track(copied ? 'prompt_copy_success' : 'prompt_copy_fallback')
+    clearTimeout(reset)
+    reset = setTimeout(() => { label.textContent = initial }, 2500)
+  })
+}
+
 function detail(track) {
   const btn = $('[data-copy]')
   const pre = $('#prompt pre')
   const fullFilm = $('.work .actions a[href^="https://www.bilibili.com/video/"]')
   fullFilm?.addEventListener('click', () => track('bilibili_open'))
   fullFilm?.addEventListener('auxclick', e => { if (e.button === 1) track('bilibili_open') })
-  let reset
-  btn.addEventListener('click', async () => {
-    const attempted = track('prompt_copy_click')
-    let copied = false
-    try {
-      await navigator.clipboard.writeText(pre.textContent)
-      copied = true
-    } catch {
-      const range = document.createRange()
-      range.selectNodeContents(pre)
-      const select = window.getSelection()
-      select.removeAllRanges()
-      select.addRange(range)
-    }
-    $('span',btn).textContent = copied ? '已复制' : '已选中，请复制'
-    if (attempted) track(copied ? 'prompt_copy_success' : 'prompt_copy_fallback')
-    clearTimeout(reset)
-    reset = setTimeout(() => { $('span',btn).textContent = '复制提示词' }, 2500)
-  })
+  setupCopy(btn, pre, track)
   const popup = $('.lightbox')
   for (const frame of all('.enlarge')) {
     frame.addEventListener('click', e => {
@@ -326,14 +332,10 @@ for (const dialog of all('dialog')) {
 if ($('.cinema')) {
   carousel()
   collection()
-  const expiry = $('.deadline')
-  if (Date.now() >= Date.parse(expiry.dataset.until)) {
-    expiry.textContent = '这张二维码已到期。请查看仓库中的最新入群信息。'
-    const link = $('.club .btn')
-    link.href = 'https://github.com/AIT-Community/code-to-video/blob/main/README.zh-CN.md#微信交流群'
-    link.removeAttribute('download')
-    link.textContent = '查看入群信息'
-    $('.qr').hidden = true
+  const button = $('[data-copy-wechat]')
+  if (button) {
+    setupCopy(button, $('#wechat-id'))
+    button.hidden = false
   }
 }
 let trackGallery = () => false

@@ -1,6 +1,5 @@
 """用 Python 3.10+ 在仓库根目录执行 python docs/site/build.py。仅用标准库。"""
 from pathlib import Path
-from hashlib import sha256
 from html import escape
 from urllib.parse import quote
 import json
@@ -11,6 +10,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 GIT = 'https://github.com/AIT-Community/code-to-video'
 HOST = 'https://ait-community.github.io/code-to-video/'
+WECHAT_ID = 'StudiousXiaoYu'
 CHECK = '--check' in sys.argv
 FILMS = json.loads((HERE/'films.json').read_text(encoding='utf-8-sig'))
 SKILLS = {
@@ -239,20 +239,18 @@ def craft():
       <div class="groups">{chr(10).join(groups)}</div>
     </section>"""
 
-def community(root):
-    path = safe('docs/assets/wechat-group.png')
-    version = sha256((ROOT/path).read_bytes()).hexdigest()[:12]
-    qr = f'{root}{path}?v={version}'
+def community():
     return f"""<section id="community" class="club" aria-labelledby="club-title">
     <div class="wrap club-inner">
       <div>
         <h2 id="club-title">微信交流群</h2>
-        <p>小雨AI验货局 &amp; AIT社区 1 群</p>
-        <p class="muted">带上你正在做的镜头，一起聊运镜、配乐和实现它的代码。</p>
-        <p class="deadline" data-until="2026-12-29T00:00:00+08:00">请在 2026 年 12 月 29 日前用微信扫码，或保存原图后在微信中识别。</p>
-        <a class="btn outline" href="{qr}" download="wechat-group.png">保存二维码</a>
+        <p>小雨AI验货局 &amp; AIT社区</p>
+        <p class="muted">想进群？在微信里搜索并添加我。</p>
       </div>
-      <a class="qr" href="{qr}" aria-label="查看入群二维码原图"><img src="{qr}" width="444" height="462" loading="lazy" alt="小雨AI验货局与 AIT社区 1 群微信二维码"></a>
+      <div class="contact">
+        <div><span class="muted">微信号</span><code id="wechat-id">{escape(WECHAT_ID)}</code></div>
+        <button type="button" class="btn primary" data-copy-wechat hidden>{icon('copy',18)}<span aria-live="polite">复制微信号</span></button>
+      </div>
     </div>
   </section>"""
 
@@ -286,7 +284,7 @@ def theatre():
 def home():
     title='代码视频作品集'
     desc='观看 AIT Community 的代码短片、立体书与手卷。对照分镜找源码，复制创作提示词，探索 Three.js、Python 和配乐技巧。'
-    return head(title, desc, '', '', media(FILMS[0]), True)+hero()+tiles()+craft()+community('')+theatre()+foot('')
+    return head(title, desc, '', '', media(FILMS[0]), True)+hero()+tiles()+craft()+community()+theatre()+foot('')
 
 def player(f):
     poster = '../../'+media(f)
